@@ -1,3 +1,7 @@
 title: 민석의 블로그
-description: 연구
-theme: minima   # 다른 이름으로 교체 가능
+description: 파이썬 코드와 그림 공유
+theme: minima
+
+# 글 작성 시 필요한 최소 메타데이터 설정
+show_excerpts: true   # 글 목록에 요약 보여주기
+author: "민석"
