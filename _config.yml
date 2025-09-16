@@ -322,6 +322,8 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
+      toc: true
+      toc_sticky: true
       comments: # true
       # mathjax: true
       use_math: true
