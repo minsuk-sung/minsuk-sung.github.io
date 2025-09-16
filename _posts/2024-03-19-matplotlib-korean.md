@@ -23,20 +23,16 @@ plt.rc('font', family='Malgun Gothic')
 ### 코랩(Colab) 및 우분투(Ubuntu) 환경
 구글 코랩과 같은 리눅스(우분투) 기반 환경에는 '맑은 고딕' 폰트가 설치되어 있지 않습니다. 따라서 **나눔폰트(Nanum Fonts)**를 직접 설치하고 Matplotlib의 폰트 캐시를 업데이트해야 합니다.
 
-- 나눔폰트 설치 및 캐시 업데이트: 아래 명령어를 실행하여 나눔폰트를 설치하고, 시스템과 Matplotlib이 폰트를 인식할 수 있도록 캐시를 재생성합니다.
+아래 명령어를 실행하여 나눔폰트를 설치하고, 시스템과 Matplotlib이 폰트를 인식할 수 있도록 캐시를 재생성합니다.
+
 ```bash
-# 나눔글꼴 설치
-!sudo apt-get install -y fonts-nanum
-
-# 폰트 캐시 재생성
-!sudo fc-cache -fv
-
-# matplotlib 캐시 삭제
-!rm ~/.cache/matplotlib -rf
+!sudo apt-get install -y fonts-nanum # 나눔글꼴 설치
+!sudo fc-cache -fv  # 폰트 캐시 재생성
+!rm ~/.cache/matplotlib -rf # matplotlib 캐시 삭제
 ```
 🚨 중요: 코랩 환경에서는 위 셀을 실행한 후, 상단 메뉴에서 **'런타임' > '런타임 다시 시작'**을 클릭하여 세션을 재시작해야 폰트 설정이 정상적으로 반영됩니다.
 
-- 나눔폰트로 폰트 설정: 세션이 다시 시작되었다면, 이제 코드에서 나눔폰트('NanumBarunGothic' 등)를 지정하여 그래프를 그릴 수 있습니다.
+세션이 다시 시작되었다면, 이제 코드에서 나눔폰트('NanumBarunGothic' 등)를 지정하여 그래프를 그릴 수 있습니다.
 
 ```python
 import matplotlib.pyplot as plt
