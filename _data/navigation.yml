@@ -12,6 +12,9 @@ main:
 sidebar-category:
   - title: Research
     children:
+      - title: "Blog"
+        url: "/blog"
+        category: "blog"
       - title: "XAI"
         url: "/xai"
         category: "xai"
