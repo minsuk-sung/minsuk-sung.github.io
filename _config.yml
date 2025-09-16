@@ -323,7 +323,8 @@ defaults:
       author_profile: true
       read_time: true
       comments: # true
-      mathjax: true
+      # mathjax: true
+      use_math: true
       share: true
       related: true
   # _pages
@@ -333,4 +334,5 @@ defaults:
     values:
       layout: single
       author_profile: true
-      mathjax: true
+      # mathjax: true
+      use_math: true
