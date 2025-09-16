@@ -5,3 +5,7 @@ theme: minima
 # 글 작성 시 필요한 최소 메타데이터 설정
 show_excerpts: true   # 글 목록에 요약 보여주기
 author: "민석"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed        # RSS 피드 (선택)
