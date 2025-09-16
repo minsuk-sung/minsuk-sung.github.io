@@ -6,7 +6,14 @@ main:
     url: /tags/
   - title: "Categories"
     url: /categories/
-  - title: "Search"
-    url: /search/
   - title: "About"
     url: /about/ # https://mmistakes.github.io/minimal-mistakes/about/
+  - title: "Search"
+    url: /search/
+
+sidebar-category:
+  - title: Research
+    children:
+      - title: "XAI"
+        url: "/xai"
+        category: "xai"
