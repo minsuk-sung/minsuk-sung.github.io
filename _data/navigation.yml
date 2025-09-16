@@ -8,8 +8,6 @@ main:
     url: /categories/
   - title: "About"
     url: /about/ # https://mmistakes.github.io/minimal-mistakes/about/
-  - title: "Search"
-    url: /search/
 
 sidebar-category:
   - title: Research
