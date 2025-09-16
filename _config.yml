@@ -17,11 +17,11 @@ minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt"
 # Site Settings
 locale                   : "ko-KR" # "en-US"
 rtl                      : # true, false (default) # turns direction of the page into right to left for RTL languages
-title                    : "성민석의 깃헙 블로그"
+title                    : "성민석의 블로그"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "성민석"
-description              : "깃헙 블로그"
+description              : "인공지능과 알고리즘 트레이딩을 좋아하는 사람"
 url                      : "https://minsuk-sung.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "minsuk-sung/minsuk-sung.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -31,7 +31,7 @@ masthead_title           : # overrides the website title displayed in the masthe
 breadcrumbs              : # true, false (default)
 words_per_minute         : 200
 enable_copy_code_button  : true # true, false (default)
-copyright                : # "copyright" name, defaults to site.title
+copyright                : "Copyright 2025 성민석" # "copyright" name, defaults to site.title
 copyright_url            : # "copyright" URL, defaults to site.url
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "giscus", "custom"
@@ -115,13 +115,13 @@ analytics:
 author:
   name             : "성민석"
   avatar           : "/assets/images/minsuk-sung.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "인공지능과 알고리즘 트레이딩을 좋아하는 사람"
-  location         : "Seoul, South Korea"
-  email            : "mssung94@gmail.com"
+  bio              : "안녕하세요. 고려대학교 인공지능학과 박사과정 성민석입니다. 사람과 인공지능의 차이점을 연구하고, 설명가능하고 해석가능한 인공지능 분석 방법을 개발합니다. 마지막으로 주식과 크립토 시장에서 알고리즘 트레이딩을 개발하는 사람입니다."
+  location         : "서울특별시"
+  email            : "minsuksung@korea.ac.kr"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      # url: "mailto:your.name@email.com"
+      url: "mailto:minsuksung@korea.ac.kr"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
@@ -133,7 +133,7 @@ author:
       # url: "https://facebook.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url: "https://github.com/"
+      url: "https://github.com/minsuk-sung"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       # url: "https://instagram.com/"
@@ -149,7 +149,7 @@ footer:
       # url:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
+      url: "https://github.com/minsuk-sung"
     - label: "GitLab"
       icon: "fab fa-fw fa-gitlab"
       # url:
@@ -159,7 +159,7 @@ footer:
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       # url:
-  since: "2013"
+  since: "2020"
 
 
 # Reading Files
@@ -323,5 +323,6 @@ defaults:
       author_profile: true
       read_time: true
       comments: # true
+      mathjax: true
       share: true
       related: true
