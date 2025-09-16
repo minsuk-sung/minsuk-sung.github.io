@@ -1,6 +1,7 @@
 ---
 layout: home
 title: "홈"
+author_profile: true  # 사이드바 프로필 표시
 ---
 
 환영합니다!  
