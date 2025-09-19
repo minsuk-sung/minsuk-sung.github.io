@@ -7,10 +7,10 @@ tags:
   - market-making
   - algorithm-trading
 ---
+# 마켓메이킹이란 무엇인가요?
 
 ![](https://hummingbot.org/blog/what-is-market-making/cover.webp)
 
-# Hummingbot 아카데미에 오신 것을 환영합니다!
 이 페이지에 오셨다면, 아마도 다음 질문 중 하나를 해보셨을 가능성이 높습니다:
 
 - 마켓 메이커란 무엇인가요?
@@ -411,3 +411,8 @@ See you soon, and I wish you all a profitable trading session!
 - <u>헤지(Hedging)</u>
   - 선물(Futures)이나 다른 거래소를 활용해서 반대 포지션을 잡음.
   - 예: 업비트에서 현물 마켓메이킹을 하면서, 바이낸스에서 반대 방향 선물 포지션을 잡아 가격 리스크를 줄임.
+
+# 참고자료
+- https://github.com/hummingbot/hummingbot
+- https://hummingbot.org/blog/what-is-market-making
+- [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/pdf/1903.07222)

@@ -7,9 +7,9 @@ tags:
   - arbitrage
   - algorithm-trading
 ---
-![](https://hummingbot.org/blog/what-is-arbitrage/cover.webp)
+# 차익거래란 무엇인가요?
 
-# Hummingbot 아카데미에 오신 것을 환영합니다!
+![](https://hummingbot.org/blog/what-is-arbitrage/cover.webp)
 
 지난주 저희는 Hummingbot 아카데미의 [첫 번째 글](/_posts/2025-09-18-hummingbot-what-is-market-making.md)로 마켓 메이킹에 대한 소개를 다루었으며, 오늘은 다음 질문에 답하기 위해 차익거래(Arbitrage)에 대해 논의합니다:
 
@@ -318,3 +318,7 @@ Also, if there is any specific topic you want us to cover on the Hummingbot Acad
 See you soon, and I wish you all a profitable trading session!
 
 </details>
+
+# 참고자료
+- https://github.com/hummingbot/hummingbot
+- https://hummingbot.org/blog/what-is-arbitrage
