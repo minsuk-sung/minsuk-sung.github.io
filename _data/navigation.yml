@@ -15,11 +15,15 @@ main:
 
 sidebar-category:
   - title: Writing
+    title_ko: 글
     children:
       - title: "Blog"
+        title_ko: "블로그"
         url: "/blog/"
         category: "blog"
       - title: "Tags"
+        title_ko: "태그"
         url: "/tags/"
       - title: "Categories"
+        title_ko: "카테고리"
         url: "/categories/"
