@@ -31,6 +31,7 @@ use_math: false
   <h2 id="intro-heading">How do humans and AI see the world?</h2>
   <p class="academic-intro__english">{{ profile.introduction }}</p>
   <p lang="ko">{{ profile.introduction_ko }}</p>
+  <p><a href="{{ '/about/' | relative_url }}">More about me <span aria-hidden="true">↗</span></a></p>
   <ul class="academic-topics" aria-label="Research interests">
     {% for interest in profile.interests %}<li>{{ interest }}</li>{% endfor %}
   </ul>
