@@ -33,9 +33,9 @@
 
 **Interfaces:** Consumes generated site directory; produces a nonzero exit on missing public routes, invalid metadata, or broken internal navigation.
 
-- [ ] Obtain the current GitHub Pages artifact.
-- [ ] Write generated-site integration checks and run against the baseline; expect failure on the missing Project/CV routes.
-- [ ] Add a build/validation workflow preserving the current Jekyll dependencies.
+- [x] Obtain the current GitHub Pages artifact.
+- [x] Write generated-site integration checks and run against the baseline; expect failure on the missing Project/CV routes.
+- [x] Add a build/validation workflow preserving the current Jekyll dependencies.
 
 ### Task 2: Academic homepage and content
 
@@ -43,15 +43,15 @@
 
 **Interfaces:** Profile and project YAML drive Liquid templates; navigation uses the existing navigation data. Posts keep their existing layouts and URLs.
 
-- [ ] Implement shared navigation, academic layout, and profile links.
-- [ ] Build homepage, Project, CV, and complete blog index from established content.
-- [ ] Preserve old pagination entry through a link/redirect to the blog index.
-- [ ] Update domain metadata and remove home pagination.
-- [ ] Run the Jekyll build and integration validation; expect success.
+- [x] Implement shared navigation, academic layout, and profile links.
+- [x] Build homepage, Project, CV, and complete blog index from established content.
+- [x] Preserve old pagination entry through a link/redirect to the blog index.
+- [x] Update domain metadata and remove home pagination.
+- [x] Run the Jekyll build and integration validation; expect success.
 
 ### Task 3: Review and publish
 
-- [ ] Review rendered pages and the requested skill's accessibility/responsive checks.
-- [ ] Request an independent code review and resolve material findings.
-- [ ] Push the validated change to GitHub and verify the Pages build.
-- [ ] Report live-domain DNS/HTTPS status accurately and supply the Cloudflare redirect rule when needed.
+- [x] Review rendered pages and the requested skill's accessibility/responsive checks.
+- [x] Request an independent code review and resolve material findings.
+- [x] Push the validated change to GitHub and verify the Pages build.
+- [x] Report live-domain DNS/HTTPS status accurately and supply the Cloudflare redirect rule when needed.
