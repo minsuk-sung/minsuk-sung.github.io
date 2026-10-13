@@ -1,6 +1,7 @@
 ---
 layout: academic
 title: Minsuk Sung
+title_ko: 성민석
 author_profile: false
 use_math: false
 ---
@@ -13,13 +14,13 @@ use_math: false
         <img src="{{ profile.portrait | relative_url }}" alt="Minsuk Sung · 성민석" width="340" height="400" fetchpriority="high">
       </div>
       <div class="academic-profile__info">
-        <p class="academic-eyebrow">Human vision &amp; Artificial intelligence</p>
+        <p class="academic-eyebrow">{% include localized.html en="Human vision & Artificial intelligence" ko="시각인지와 인공지능" %}</p>
         <h1 id="profile-name">{{ profile.name }}</h1>
         <p class="academic-profile__name" lang="ko">{{ profile.name_ko }}</p>
-        <p class="academic-profile__position">{{ profile.position }}</p>
-        <p><a href="{{ profile.lab_url }}">{{ profile.lab }}</a><br>{{ profile.institution }}</p>
-        <p class="academic-profile__location">{{ profile.location }}</p>
-        <a class="academic-button" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
+        <p class="academic-profile__position">{% include localized.html en=profile.position ko=profile.position_ko %}</p>
+        <p><a href="{{ profile.lab_url }}">{{ profile.lab }}</a><br>{% include localized.html en=profile.institution ko=profile.institution_ko %}</p>
+        <p class="academic-profile__location">{% include localized.html en=profile.location ko=profile.location_ko %}</p>
+        <a class="academic-button" href="{{ '/cv/' | relative_url }}">{% include localized.html en="View CV" ko="CV 보기" %} <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
@@ -27,27 +28,26 @@ use_math: false
 </section>
 
 <section class="academic-section academic-intro" aria-labelledby="intro-heading">
-  <p class="academic-eyebrow">About my work</p>
-  <h2 id="intro-heading">How do humans and AI see the world?</h2>
-  <p class="academic-intro__english">{{ profile.introduction }}</p>
-  <p lang="ko">{{ profile.introduction_ko }}</p>
-  <p><a href="{{ '/about/' | relative_url }}">More about me <span aria-hidden="true">↗</span></a></p>
-  <ul class="academic-topics" aria-label="Research interests">
-    {% for interest in profile.interests %}<li>{{ interest }}</li>{% endfor %}
+  <p class="academic-eyebrow">{% include localized.html en="About my work" ko="연구 소개" %}</p>
+  <h2 id="intro-heading">{% include localized.html en="How do humans and AI see the world?" ko="사람과 AI는 세상을 어떻게 볼까요?" %}</h2>
+  <p class="academic-intro__english">{% include localized.html en=profile.introduction ko=profile.introduction_ko %}</p>
+  <p><a href="{{ '/about/' | relative_url }}">{% include localized.html en="More about me" ko="소개 더 보기" %} <span aria-hidden="true">↗</span></a></p>
+  <ul class="academic-topics" aria-label="Research interests" data-aria-label-en="Research interests" data-aria-label-ko="연구 관심사">
+    {% for interest in profile.interests %}<li>{% include localized.html en=interest.en ko=interest.ko %}</li>{% endfor %}
   </ul>
 </section>
 
 <section class="academic-section" aria-labelledby="project-heading">
   <div class="academic-section__heading">
-    <h2 id="project-heading">Projects &amp; interests</h2>
-    <a href="{{ '/project/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
+    <h2 id="project-heading">{% include localized.html en="Projects & interests" ko="프로젝트와 관심 주제" %}</h2>
+    <a href="{{ '/project/' | relative_url }}">{% include localized.html en="Explore projects" ko="프로젝트 보기" %} <span aria-hidden="true">↗</span></a>
   </div>
   <div class="academic-project-grid">
     {% for project in site.data.projects %}
       <article class="academic-project-preview">
-        <p class="academic-eyebrow">{{ project.category }}</p>
-        <h3><a href="{{ '/project/' | relative_url }}#{{ project.id }}">{{ project.title }}</a></h3>
-        <p lang="ko">{{ project.description }}</p>
+        <p class="academic-eyebrow">{% include localized.html en=project.category ko=project.category_ko %}</p>
+        <h3><a href="{{ '/project/' | relative_url }}#{{ project.id }}">{% include localized.html en=project.title ko=project.title_ko %}</a></h3>
+        <p>{% include localized.html en=project.description_en ko=project.description %}</p>
       </article>
     {% endfor %}
   </div>
@@ -55,8 +55,8 @@ use_math: false
 
 <section class="academic-section" aria-labelledby="writing-heading">
   <div class="academic-section__heading">
-    <h2 id="writing-heading">Selected writing</h2>
-    <a href="{{ '/blog/' | relative_url }}">All posts <span aria-hidden="true">↗</span></a>
+    <h2 id="writing-heading">{% include localized.html en="Selected writing" ko="주요 글" %}</h2>
+    <a href="{{ '/blog/' | relative_url }}">{% include localized.html en="All posts" ko="전체 글" %} <span aria-hidden="true">↗</span></a>
   </div>
   {% assign selected_slugs = "hummingbot-Avellaneda-Stoikov,random-seed,matplotlib-korean" | split: "," %}
   {% for slug in selected_slugs %}
@@ -65,7 +65,7 @@ use_math: false
         <article class="academic-writing">
           <div>
             <p class="academic-writing__topics">{{ post.tags | join: ' · ' }}</p>
-            <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+            <h3 lang="{{ post.lang | default: 'ko' }}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
           </div>
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
         </article>

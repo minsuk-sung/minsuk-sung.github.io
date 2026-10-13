@@ -1,0 +1,11 @@
+/* English remains readable when JavaScript is unavailable. */
+html:not([data-site-language="ko"]) [data-language="ko"],
+html[data-site-language="ko"] [data-language="en"],
+html:not([data-language-ready]) .academic-language {
+  display: none !important;
+}
+
+[data-language="ko"] {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

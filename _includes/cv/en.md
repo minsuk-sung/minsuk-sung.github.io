@@ -1,0 +1,56 @@
+## Research interests
+
+Human & AI Visual Perception · Explainable AI · Vision-Language Models · Computer Vision
+
+## Education
+
+- **Integrated M.S./Ph.D. in Artificial Intelligence, Korea University** — Mar. 2020–Present
+- **B.S. in Computer Engineering, Hongik University** — Mar. 2014–Feb. 2020
+
+## Research experience
+
+- **Cognitive Systems Lab** — Nov. 2020–Present  
+  Human-like object detection. Advisor: [Christian Wallraven](https://scholar.google.com/citations?user=VJuuzLwAAAAJ&hl=en).
+- **PRML Lab** — Jan. 2020–Oct. 2020  
+  Reinforcement learning for optimal trade execution and slippage minimization.
+
+## Publications & presentations
+
+- Ha Yoon Song, Moo Sang Baek, **Minsuk Sung**. “Generating Human Mobility Route Based on Generative Adversarial Network.” **FedCSIS 2019**. [Google Scholar](https://scholar.google.com/citations?user=_tRU3aIAAAAJ&hl=ko)
+- **Minsuk Sung**, Ha Yoon Song. “Prediction on Visited Stations through the Analysis of Individual Movements Data.” **Korean Institute of Information Scientists and Engineers, 2019**.
+
+## Teaching & service
+
+- **NAVER Boostcamp, cohorts 1–8** — 2021–Present: Teaching assistant for competition development and lecture content review
+- **Intel Korea** — 2019–2023: Object detection, image classification, and OpenVINO conversion workshops
+- **SK company-wide AI training for new employees** — Jan. 2021: Teaching assistant for machine learning and deep learning fundamentals
+- **National Information Society Agency (NIA)** — Analytics infrastructure training
+- **FAST CAMPUS** — Teaching assistant for course development
+- **Samsung Electronics DS** — Deep learning leadership training
+
+## Experience & activities
+
+- **Mirae Asset Daewoo internship** — Jan.–Feb. 2021: Financial app reputation analysis and comparative NLP research
+- **BOAZ student data science community, organizing team** — Jan. 2019–Jan. 2020: Introductory crawling and deep learning lectures, and Kaggle workshops
+- **HIARC, Hongik University algorithm club** — Mar. 2018–Feb. 2019
+- Data science training and study groups, including *Hands-On Machine Learning* and *Deep Learning from Scratch*
+
+## Awards
+
+- Feb. 2021 — Oral disease medical imaging AI competition: **3rd place**
+- Dec. 2020 — 4th Big Data Festival: **Excellence Award**
+- June 2020 — Biological optical data AI competition: **7th of 696**
+- Apr. 2020 — Public data temperature estimation AI competition: **2nd of 1,081**
+- Nov. 2019 — 3rd Big Data Festival: **Gold Award**
+- Nov. 2019 — 7th Big Contest: **Top Excellence Award**
+- Sept. 2019 — Space weather disaster prediction AI competition: **7th in the finals**
+- Mar. 2019 — Seoul Hardware Hackathon: **3rd place**
+
+## Patents
+
+- 2018 — Route optimization using delivery hubs
+- 2019 — Human mobility route prediction using GANs
+
+## Contact
+
+[minsuksung@korea.ac.kr](mailto:minsuksung@korea.ac.kr) · Seoul, South Korea

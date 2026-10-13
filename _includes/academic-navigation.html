@@ -3,7 +3,7 @@
     <a class="academic-brand" href="{{ '/' | relative_url }}">
       {{ site.data.profile.name }} <span lang="ko">{{ site.data.profile.name_ko }}</span>
     </a>
-    <nav class="academic-nav" id="site-nav" aria-label="Primary navigation">
+    <nav class="academic-nav" id="site-nav" aria-label="Primary navigation" data-aria-label-en="Primary navigation" data-aria-label-ko="주 메뉴">
       {% for link in site.data.navigation.main %}
         {% assign active = false %}
         {% if link.url == '/' %}
@@ -11,13 +11,17 @@
         {% elsif page.url contains link.url %}
           {% assign active = true %}
         {% endif %}
-        <a href="{{ link.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        <a href="{{ link.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{% include localized.html en=link.title ko=link.title_ko %}</a>
       {% endfor %}
       {% if site.search %}
-        <button class="search__toggle academic-search" type="button" aria-label="{{ site.data.ui-text[site.locale].search_label | default: 'Search' }}">
+        <button class="search__toggle academic-search" type="button" aria-label="Search" data-aria-label-en="Search" data-aria-label-ko="검색">
           <i class="fas fa-search" aria-hidden="true"></i>
         </button>
       {% endif %}
     </nav>
+    <div class="academic-language" role="group" aria-label="Language" data-aria-label-en="Language" data-aria-label-ko="언어 선택">
+      <button type="button" data-set-language="en" lang="en" aria-pressed="true" aria-label="View in English">EN</button>
+      <button type="button" data-set-language="ko" lang="ko" aria-pressed="false" aria-label="한국어로 보기">한국어</button>
+    </div>
   </div>
 </header>
