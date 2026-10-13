@@ -19,7 +19,7 @@ tags:
 - 마켓 메이킹 로봇은 어떻게 만드나요?
 - 그렇다면, 제대로 찾아오셨습니다!
 
-저희 [Hummingbot]()의 목표는 여러분이 마켓 메이킹에 대해 더 많이 배우고, 저희의 무료 오픈소스 로봇을 사용하여 자신만의 전략을 구현하는 방법을 돕는 것입니다.
+저희 [Hummingbot](https://hummingbot.org/)의 목표는 여러분이 마켓 메이킹에 대해 더 많이 배우고, 저희의 무료 오픈소스 로봇을 사용하여 자신만의 전략을 구현하는 방법을 돕는 것입니다.
 
 ## 그런데 마켓 메이커가 무엇일까요?
 
@@ -190,7 +190,7 @@ If you reached this page, there is a high probability that you have been asking 
 - How do I create a market making robot?
 - Then you are on the right place!
 
-Here at [Hummingbot](), our goal is to help you learn more about market making and how to use our free open-source robot to implement your own strategy.
+Here at [Hummingbot](https://hummingbot.org/), our goal is to help you learn more about market making and how to use our free open-source robot to implement your own strategy.
 
 ## But what is a Market Maker?
 

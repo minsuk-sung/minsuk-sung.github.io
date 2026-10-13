@@ -1,0 +1,33 @@
+---
+title: Project
+layout: academic
+permalink: /project/
+author_profile: false
+use_math: false
+---
+<header class="academic-page-heading">
+  <p class="academic-eyebrow">Research &amp; technical work</p>
+  <h1>Project</h1>
+  <p>연구 관심 주제와 기술 작업을 소개합니다.</p>
+</header>
+<div class="academic-project-list">
+  {% for project in site.data.projects %}
+    <article class="academic-project" id="{{ project.id }}">
+      <p class="academic-eyebrow">{{ project.category }}</p>
+      <h2>{{ project.title }}</h2>
+      <p lang="ko">{{ project.description }}</p>
+      <ul class="academic-topics" aria-label="Project topics">
+        {% for topic in project.topics %}<li>{{ topic }}</li>{% endfor %}
+      </ul>
+      <div class="academic-project__links">
+        {% for link in project.links %}
+          {% if link.url contains '://' %}
+            <a href="{{ link.url | escape }}">{{ link.label }} <span aria-hidden="true">↗</span></a>
+          {% else %}
+            <a href="{{ link.url | relative_url }}">{{ link.label }} <span aria-hidden="true">↗</span></a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </article>
+  {% endfor %}
+</div>

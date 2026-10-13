@@ -1,6 +1,74 @@
 ---
-layout: home
-author_profile: true
-sidebar:
-    nav: "sidebar-category"
+layout: academic
+title: Minsuk Sung
+author_profile: false
+use_math: false
 ---
+
+{% assign profile = site.data.profile %}
+<section class="academic-hero" aria-labelledby="profile-name">
+  <div class="academic-hero__band">
+    <div class="academic-profile">
+      <div class="academic-profile__portrait">
+        <img src="{{ profile.portrait | relative_url }}" alt="Minsuk Sung · 성민석" width="340" height="400" fetchpriority="high">
+      </div>
+      <div class="academic-profile__info">
+        <p class="academic-eyebrow">Human vision &amp; Artificial intelligence</p>
+        <h1 id="profile-name">{{ profile.name }}</h1>
+        <p class="academic-profile__name" lang="ko">{{ profile.name_ko }}</p>
+        <p class="academic-profile__position">{{ profile.position }}</p>
+        <p><a href="{{ profile.lab_url }}">{{ profile.lab }}</a><br>{{ profile.institution }}</p>
+        <p class="academic-profile__location">{{ profile.location }}</p>
+        <a class="academic-button" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="academic-profile__links">{% include academic-links.html %}</div>
+</section>
+
+<section class="academic-section academic-intro" aria-labelledby="intro-heading">
+  <p class="academic-eyebrow">About my work</p>
+  <h2 id="intro-heading">How do humans and AI see the world?</h2>
+  <p class="academic-intro__english">{{ profile.introduction }}</p>
+  <p lang="ko">{{ profile.introduction_ko }}</p>
+  <ul class="academic-topics" aria-label="Research interests">
+    {% for interest in profile.interests %}<li>{{ interest }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="academic-section" aria-labelledby="project-heading">
+  <div class="academic-section__heading">
+    <h2 id="project-heading">Projects &amp; interests</h2>
+    <a href="{{ '/project/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="academic-project-grid">
+    {% for project in site.data.projects %}
+      <article class="academic-project-preview">
+        <p class="academic-eyebrow">{{ project.category }}</p>
+        <h3><a href="{{ '/project/' | relative_url }}#{{ project.id }}">{{ project.title }}</a></h3>
+        <p lang="ko">{{ project.description }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="academic-section" aria-labelledby="writing-heading">
+  <div class="academic-section__heading">
+    <h2 id="writing-heading">Selected writing</h2>
+    <a href="{{ '/blog/' | relative_url }}">All posts <span aria-hidden="true">↗</span></a>
+  </div>
+  {% assign selected_slugs = "hummingbot-Avellaneda-Stoikov,random-seed,matplotlib-korean" | split: "," %}
+  {% for slug in selected_slugs %}
+    {% for post in site.posts %}
+      {% if post.url contains slug %}
+        <article class="academic-writing">
+          <div>
+            <p class="academic-writing__topics">{{ post.tags | join: ' · ' }}</p>
+            <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          </div>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+        </article>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+</section>

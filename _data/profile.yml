@@ -1,0 +1,34 @@
+name: Minsuk Sung
+name_ko: 성민석
+position: Ph.D. Student in Artificial Intelligence
+lab: Cognitive Systems Lab
+lab_url: https://cogsys.korea.ac.kr/
+institution: Korea University
+location: Seoul, South Korea
+portrait: /assets/images/minsuk-sung.jpg
+introduction: >-
+  I study the differences between human and AI visual perception, and develop
+  methods for explaining and interpreting artificial intelligence.
+introduction_ko: >-
+  사람과 인공지능이 세상을 보는 방식의 차이를 연구합니다.
+  설명 가능하고 해석 가능한 AI 분석 방법을 개발하며, 연구와 실험의 과정을 기술 글로 기록합니다.
+interests:
+  - Human & AI Visual Perception
+  - Explainable AI
+  - Vision-Language Models
+links:
+  - label: Email
+    url: mailto:minsuksung@korea.ac.kr
+    icon: fas fa-envelope
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=_tRU3aIAAAAJ&hl=ko
+    icon: fas fa-graduation-cap
+  - label: ORCID
+    url: https://orcid.org/0009-0007-2282-6873
+    icon: fab fa-orcid
+  - label: ResearchGate
+    url: https://www.researchgate.net/profile/Minsuk-Sung?ev=hdr_xprf
+    icon: fab fa-researchgate
+  - label: GitHub
+    url: https://github.com/minsuk-sung
+    icon: fab fa-github

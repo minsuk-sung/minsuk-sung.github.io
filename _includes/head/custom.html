@@ -1,5 +1,11 @@
 <!-- start custom head snippets -->
 
-<!-- insert favicons. use https://realfavicongenerator.net/ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+{% if page.redirect_to %}
+  <meta http-equiv="refresh" content="0;url={{ page.redirect_to | relative_url }}">
+{% endif %}
 
 <!-- end custom head snippets -->

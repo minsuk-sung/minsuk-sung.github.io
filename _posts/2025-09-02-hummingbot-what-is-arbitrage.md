@@ -11,7 +11,7 @@ tags:
 
 ![](https://hummingbot.org/blog/what-is-arbitrage/cover.webp)
 
-지난주 저희는 Hummingbot 아카데미의 [첫 번째 글](/_posts/2025-09-18-hummingbot-what-is-market-making.md)로 마켓 메이킹에 대한 소개를 다루었으며, 오늘은 다음 질문에 답하기 위해 차익거래(Arbitrage)에 대해 논의합니다:
+지난주 저희는 Hummingbot 아카데미의 [첫 번째 글](/blog/hummingbot-what-is-market-making/)로 마켓 메이킹에 대한 소개를 다루었으며, 오늘은 다음 질문에 답하기 위해 차익거래(Arbitrage)에 대해 논의합니다:
 
 - 차익거래란 무엇인가요?
 - 차익거래자들은 무슨 일을 하나요?
@@ -171,7 +171,7 @@ CEX 모델은 전통적인 금융 시장에 이미 존재하는 것을 반영한
 
 # Welcome to Hummingbot Academy!
 
-Last week we published the [first article](/_posts/2025-09-18-hummingbot-what-is-market-making.md) of the Hummingbot Academy, covering an introduction to what is Market Making, and today we discuss Arbitrage in order to answer the following questions:
+Last week we published the [first article](/blog/hummingbot-what-is-market-making/) of the Hummingbot Academy, covering an introduction to what is Market Making, and today we discuss Arbitrage in order to answer the following questions:
 
 - What is arbitrage?
 - What do arbitrageurs do?
