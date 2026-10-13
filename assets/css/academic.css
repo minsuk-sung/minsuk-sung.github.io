@@ -240,7 +240,8 @@
   font-size: 16px;
 }
 
-#main.academic-main .academic-button {
+#main.academic-main .academic-button,
+#main.academic-main .academic-button:visited {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -257,8 +258,10 @@
   transition: background-color 150ms ease;
 }
 
-#main.academic-main .academic-button:hover {
+#main.academic-main .academic-button:hover,
+#main.academic-main .academic-button:visited:hover {
   background: var(--academic-link-hover);
+  color: var(--academic-white);
 }
 
 .academic-profile__links {
