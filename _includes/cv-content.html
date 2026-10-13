@@ -1,0 +1,8 @@
+{% capture cv_english %}{% include cv/en.md %}{% endcapture %}
+{% capture cv_korean %}{% include cv/ko.md %}{% endcapture %}
+<section data-language="en" lang="en" aria-label="Academic CV">
+  {{ cv_english | markdownify }}
+</section>
+<section data-language="ko" lang="ko" aria-label="연구 이력">
+  {{ cv_korean | markdownify }}
+</section>

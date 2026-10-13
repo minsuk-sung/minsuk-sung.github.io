@@ -39,7 +39,7 @@ $(document).ready(function() {
         })
       });
     resultdiv.empty();
-    resultdiv.prepend('<p class="results__found">'+result.length+' {{ site.data.ui-text[site.locale].results_found | default: "Result(s) found" }}</p>');
+    resultdiv.prepend('<p class="results__found">'+result.length+' <span lang="en" data-language="en">result(s) found</span><span lang="ko" data-language="ko">개의 검색 결과</span></p>');
     for (var item in result) {
       var ref = result[item].ref;
       if(store[ref].teaser){

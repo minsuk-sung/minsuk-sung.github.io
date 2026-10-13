@@ -8,13 +8,25 @@ Built with Jekyll and the Minimal Mistakes theme; hosted on GitHub Pages.
 - Home: index.html
 - Academic profile and links: _data/profile.yml
 - Project summaries: _data/projects.yml
-- CV: _pages/cv.md
+- CV: _pages/cv.md and _includes/cv/en.md / _includes/cv/ko.md
 - Blog posts: _posts/
 - Navigation: _data/navigation.yml
 - Academic styles: assets/css/academic.css
 
 Keep existing post filenames and categories when updating articles so their public URLs remain stable.
 The older About, tags, categories, search, and feed routes remain available.
+
+## Language and fonts
+
+The header switches between English and Korean. The initial language follows the
+browser preference; explicit ?lang=en or ?lang=ko links take priority. The selected
+language is retained between pages and reloads. Without JavaScript, the English
+profile and CV remain readable. Blog articles retain their original language.
+
+Edit both language variants when changing profile/project data, localized template
+labels, or CV Markdown. About reuses the CV content so both pages stay consistent.
+Typography uses Pretendard Variable v1.3.9 through its dynamic subset stylesheet;
+article code blocks keep the theme's monospace font.
 
 ## Local preview
 

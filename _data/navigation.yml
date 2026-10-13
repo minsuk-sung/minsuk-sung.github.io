@@ -1,12 +1,16 @@
 # main links
 main:
   - title: "Home"
+    title_ko: "홈"
     url: /
   - title: "Project"
+    title_ko: "프로젝트"
     url: /project/
   - title: "Blog"
+    title_ko: "블로그"
     url: /blog/
   - title: "CV"
+    title_ko: "CV"
     url: /cv/
 
 sidebar-category:

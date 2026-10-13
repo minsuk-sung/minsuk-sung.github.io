@@ -12,7 +12,9 @@ Preserve Jekyll and GitHub Pages. Use a shared navigation on all pages, a spacio
 
 ## Visual direction
 
-Use a white page with a restrained pastel hero band and a centered portrait/affiliation card. Use scholarly navy #1E3A5F, foreground #0F172A, muted text #475569, and a light #F8FAFC surface. Use Crimson Pro for English display headings and Atkinson Hyperlegible/system fonts for body text, with Korean font fallbacks. Keep visible focus, minimum 44px navigation targets, native links, responsive stacking, and reduced-motion support.
+Use a white page with a restrained pastel hero band and a centered portrait/affiliation card. Use scholarly navy #1E3A5F, foreground #0F172A, muted text #475569, and a light #F8FAFC surface. Following the user's typography revision, use Pretendard Variable for both English and Korean headings and body text, while retaining monospace for article code. Keep visible focus, minimum 44px navigation targets, native links, responsive stacking, and reduced-motion support.
+
+Provide an English/Korean header switch for the profile, project descriptions, CV, and site interface. Detect the browser's preferred language on first visit, retain an explicit choice between pages, and support shareable ?lang=en / ?lang=ko URLs. Existing blog articles keep their original language. The English academic content remains readable without JavaScript.
 
 Source: ui-ux-pro-max .claude/skills/ui-ux-pro-max/SKILL.md, academic palette/typography and Swiss Modernism guidance. The generated newsletter and storytelling patterns did not fit this task and are intentionally not used.
 
