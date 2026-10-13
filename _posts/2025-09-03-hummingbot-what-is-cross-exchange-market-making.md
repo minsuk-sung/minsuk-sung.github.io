@@ -56,7 +56,7 @@ tags:
 <!-- ========================================================================================== -->
 ## 2️⃣ 이것이 마켓 메이킹과 무슨 관련이 있나요?
 <!-- ========================================================================================== -->
-저희의 이전 [Pure Makret Making (PMM)](/_posts/2025-09-18-hummingbot-what-is-market-making.md)에 대한 글에서, 우리는 마켓 메이커가 거래를 촉진하기 위해 매수(bid)와 매도(ask) 주문을 모두 내는 사람이라고 설명했습니다. 위의 교차 거래소 마켓 메이킹 예시에서, 제가 기타를 팔겠다고 제안하고 가격을 명시하며 메이커 역할을 하는 것을 볼 수 있습니다. 이것이 마켓 메이커가 하는 일의 절반입니다.
+저희의 이전 [Pure Makret Making (PMM)](/blog/hummingbot-what-is-market-making/)에 대한 글에서, 우리는 마켓 메이커가 거래를 촉진하기 위해 매수(bid)와 매도(ask) 주문을 모두 내는 사람이라고 설명했습니다. 위의 교차 거래소 마켓 메이킹 예시에서, 제가 기타를 팔겠다고 제안하고 가격을 명시하며 메이커 역할을 하는 것을 볼 수 있습니다. 이것이 마켓 메이커가 하는 일의 절반입니다.
 
 하지만 저는 매수 측에서도 동일한 거래를 할 수 있습니다. 제 다른 친구 데이브는 기타를 사고 싶어 하지만, 그는 단지 95달러만 지불할 의향이 있습니다. 이 가격에서는 그와 앨리스는 거래할 수 없습니다. 왜냐하면 그의 예산 95달러는 앨리스의 요구 가격 100달러보다 낮기 때문입니다. 제가 데이브에게 기타를 팔 수 있다는 것을 알기 때문에, 앨리스의 기타를 팔려고 돌아다니는 동시에, 데이브에게 팔 수 있는 다른 기타를 사겠다고 제안하며 돌아다닐 수 있습니다.
 
@@ -293,7 +293,7 @@ In my transaction with Alice in both scenarios, I was a taker: I accepted her of
 
 ## What does this have to do with market making?
 
-In our previous article on [pure market making](/_posts/2025-09-18-hummingbot-what-is-market-making.md), we explained that a market maker is someone who places both bid and ask orders in order to facilitate trading. You can see that in the cross-exchange market making example above, I am acting as a maker, offering a guitar to sell and specifying a price. So that's one half of what a market maker does.
+In our previous article on [pure market making](/blog/hummingbot-what-is-market-making/), we explained that a market maker is someone who places both bid and ask orders in order to facilitate trading. You can see that in the cross-exchange market making example above, I am acting as a maker, offering a guitar to sell and specifying a price. So that's one half of what a market maker does.
 
 But I can also do the same transaction for the buy side. I have another friend, Dave, who wants to buy a guitar, but he is only willing to pay $95. At this price, he and Alice can't trade, because his budget of $95 is below Alice's asking price of $100. Since I know that I can sell a guitar to Dave, at the same time I'm going around trying to sell Alice's guitar, I can go around offering to buy another guitar that I can sell to Dave.
 

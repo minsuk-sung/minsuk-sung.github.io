@@ -1,0 +1,23 @@
+<header class="academic-header">
+  <div class="academic-header__inner">
+    <a class="academic-brand" href="{{ '/' | relative_url }}">
+      {{ site.data.profile.name }} <span lang="ko">{{ site.data.profile.name_ko }}</span>
+    </a>
+    <nav class="academic-nav" id="site-nav" aria-label="Primary navigation">
+      {% for link in site.data.navigation.main %}
+        {% assign active = false %}
+        {% if link.url == '/' %}
+          {% if page.url == '/' %}{% assign active = true %}{% endif %}
+        {% elsif page.url contains link.url %}
+          {% assign active = true %}
+        {% endif %}
+        <a href="{{ link.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endfor %}
+      {% if site.search %}
+        <button class="search__toggle academic-search" type="button" aria-label="{{ site.data.ui-text[site.locale].search_label | default: 'Search' }}">
+          <i class="fas fa-search" aria-hidden="true"></i>
+        </button>
+      {% endif %}
+    </nav>
+  </div>
+</header>

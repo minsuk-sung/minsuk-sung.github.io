@@ -7,12 +7,12 @@
   <head>
     {% include head.html %}
     {% include head/custom.html %}
-    {% include mathjax_support.html %}
+    {% if page.use_math %}{% include mathjax_support.html %}{% endif %}
   </head>
 
-  <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}" dir="{% if site.rtl %}rtl{% else %}ltr{% endif %}">
+  <body class="layout--{{ page.layout | default: layout.layout }}{% if page.layout == 'academic' %} academic-page{% endif %}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}" dir="{% if site.rtl %}rtl{% else %}ltr{% endif %}">
     {% include_cached skip-links.html %}
-    {% include_cached masthead.html %}
+    {% include academic-navigation.html %}
 
     <div class="initial-content">
       {{ content }}

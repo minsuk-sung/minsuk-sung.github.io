@@ -1,0 +1,34 @@
+- id: human-ai-vision
+  title: Human & AI Visual Perception
+  category: Research focus
+  description: >-
+    사람과 다양한 인공지능 모델의 시각인지 차이를 연구합니다.
+    모델이 시각 정보를 표현하고 객체를 탐지하는 방식을 인간의 인지 과정과 비교합니다.
+  topics: [Computer Vision, Human-AI Interaction]
+  links:
+    - label: Academic profile
+      url: https://scholar.google.com/citations?user=_tRU3aIAAAAJ&hl=ko
+
+- id: explainable-ai
+  title: Explainable AI
+  category: Research focus
+  description: >-
+    인공지능의 판단을 설명하고 해석하는 분석 방법을 연구합니다.
+    시각 모델과 비전-언어 모델의 동작을 이해하는 데 관심이 있습니다.
+  topics: [XAI, Vision-Language Models]
+  links:
+    - label: Research background
+      url: /cv/
+
+- id: algorithmic-trading
+  title: Algorithmic Trading
+  category: Technical notes
+  description: >-
+    주식과 크립토 시장의 알고리즘 트레이딩을 공부하고 개발합니다.
+    Hummingbot의 마켓 메이킹, 차익거래, 인벤토리 리스크와 Avellaneda–Stoikov 전략을 글로 정리합니다.
+  topics: [Market Making, Hummingbot, Quantitative Finance]
+  links:
+    - label: Avellaneda–Stoikov strategy
+      url: /blog/hummingbot-Avellaneda-Stoikov/
+    - label: Market making
+      url: /blog/hummingbot-what-is-market-making/

@@ -28,6 +28,7 @@
 {% endif %}
 
 <!-- MathJax 추가 -->
+{% if page.use_math %}
 <script type="text/javascript" async
     src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML">
 </script>
@@ -44,3 +45,4 @@ MathJax.Hub.Config({
     "HTML-CSS": { availableFonts: ["TeX"] }
 });
 </script>
+{% endif %}

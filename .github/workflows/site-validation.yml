@@ -1,0 +1,30 @@
+name: Site validation
+
+on:
+  push:
+    branches: [main, feat/academic-homepage]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build site
+        run: bundle exec jekyll build --trace
+      - name: Check public routes and links
+        run: python3 scripts/check_site.py _site
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-preview
+          path: _site
+          retention-days: 7

@@ -2,19 +2,20 @@
 main:
   - title: "Home"
     url: /
-  - title: "Tags"
-    url: /tags/
-  - title: "Categories"
-    url: /categories/
-  - title: "About"
-    url: /about/ # https://mmistakes.github.io/minimal-mistakes/about/
+  - title: "Project"
+    url: /project/
+  - title: "Blog"
+    url: /blog/
+  - title: "CV"
+    url: /cv/
 
 sidebar-category:
-  - title: Research
+  - title: Writing
     children:
       - title: "Blog"
-        url: "/blog"
+        url: "/blog/"
         category: "blog"
-      - title: "XAI"
-        url: "/xai"
-        category: "xai"
+      - title: "Tags"
+        url: "/tags/"
+      - title: "Categories"
+        url: "/categories/"
