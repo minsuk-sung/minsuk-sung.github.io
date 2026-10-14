@@ -65,7 +65,7 @@ use_math: false
     <a href="{{ '/project/' | relative_url }}">{% include localized.html en="Explore projects" ko="프로젝트 보기" %} <span aria-hidden="true">↗</span></a>
   </div>
   <div class="academic-project-grid">
-    {% for project in site.data.projects %}
+    {% for project in site.data.projects limit: 3 %}
       <article class="academic-project-preview">
         <p class="academic-eyebrow">{% include localized.html en=project.category ko=project.category_ko %}</p>
         <h3><a href="{{ '/project/' | relative_url }}#{{ project.id }}">{% include localized.html en=project.title ko=project.title_ko %}</a></h3>

@@ -528,6 +528,45 @@
   max-width: 72ch;
 }
 
+.academic-project__points {
+  max-width: 72ch;
+  margin: 0 0 8px;
+  padding-inline-start: 20px;
+}
+
+.academic-project__points li {
+  margin-bottom: 8px;
+  color: var(--academic-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.academic-project__points li::marker {
+  color: var(--academic-navy);
+}
+
+.academic-project__figure {
+  max-width: 880px;
+  margin: 24px 0 8px;
+  padding: 16px;
+  border: 1px solid var(--academic-line);
+  border-radius: 3px;
+  background: var(--academic-white);
+}
+
+.academic-project__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.academic-project__figure figcaption {
+  margin-top: 12px;
+  color: var(--academic-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .academic-project__links {
   display: flex;
   flex-wrap: wrap;

@@ -9,6 +9,8 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 
 ## Research experience
 
+- **Multi-Agent Quant Lab (MAQ Lab)** — Founder & lab leader, Nov. 2025–Present  
+  Open study building live-ready algorithmic trading systems with AI coding agents; two cohorts completed. Papers at ICAIF 2026 and MARBLE 2026. [Website](https://multi-agent-quant-lab.github.io/)
 - **Cognitive Systems Lab** — Nov. 2020–Present  
   Human-like object detection. Advisor: [Christian Wallraven](https://scholar.google.com/citations?user=VJuuzLwAAAAJ&hl=en).
 - **PRML Lab** — Jan. 2020–Oct. 2020  

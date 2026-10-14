@@ -17,6 +17,17 @@ use_math: false
       <p class="academic-eyebrow">{% include localized.html en=project.category ko=project.category_ko %}</p>
       <h2>{% include localized.html en=project.title ko=project.title_ko %}</h2>
       <p>{% include localized.html en=project.description_en ko=project.description %}</p>
+      {% if project.points %}
+        <ul class="academic-project__points">
+          {% for point in project.points %}<li>{% include localized.html en=point.en ko=point.ko %}</li>{% endfor %}
+        </ul>
+      {% endif %}
+      {% if project.image %}
+        <figure class="academic-project__figure">
+          <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" loading="lazy">
+          {% if project.image_caption_en %}<figcaption>{% include localized.html en=project.image_caption_en ko=project.image_caption_ko %}</figcaption>{% endif %}
+        </figure>
+      {% endif %}
       <ul class="academic-topics" aria-label="Project topics" data-aria-label-en="Project topics" data-aria-label-ko="프로젝트 주제">
         {% for topic in project.topics %}<li>{% include localized.html en=topic.en ko=topic.ko %}</li>{% endfor %}
       </ul>

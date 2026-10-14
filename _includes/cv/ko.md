@@ -9,6 +9,8 @@
 
 ## 연구 경력
 
+- **Multi-Agent Quant Lab (MAQ Lab)** — 설립·랩장, 2025.11 ~ 현재  
+  AI 코딩 에이전트로 실거래 가능한 알고리즘 트레이딩 시스템을 만드는 오픈 스터디, 2기 운영 완료. ICAIF 2026·MARBLE 2026 논문 발표. [홈페이지](https://multi-agent-quant-lab.github.io/)
 - **Cognitive Systems Lab** — 2020.11 ~ 현재  
   인간 유사 객체 탐지 연구. 지도교수: [Christian Wallraven](https://scholar.google.com/citations?user=VJuuzLwAAAAJ&hl=en).
 - **PRML Lab** — 2020.01 ~ 2020.10  

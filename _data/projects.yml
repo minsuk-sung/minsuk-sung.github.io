@@ -1,27 +1,73 @@
 - id: alphaleak
   title: AlphaLeak
   title_ko: AlphaLeak
-  category: ICAIF 2026 · First-author paper
-  category_ko: ICAIF 2026 · 제1저자 논문
+  category: ICAIF 2026 · First-author paper · Oral
+  category_ko: ICAIF 2026 · 제1저자 논문 · 구두 발표
   description_en: >-
-    "What ‘Blind’ LLM Trading Benchmarks Still See." A study of what LLM trading
-    benchmarks that are meant to be blind to future information still let the
-    model see, accepted at the ACM International Conference on AI in Finance 2026.
+    “What ‘Blind’ LLM Trading Benchmarks Still See.” Several LLM stock-ranking
+    benchmarks call themselves blind after swapping tickers and company names
+    for anonymous labels. AlphaLeak audits that claim with a matched
+    utility–linkability design: every comparison holds the stock, the rebalance
+    date, the numeric features and the realized return fixed, and varies only
+    the visible identity and the news representation.
   description: >-
-    "What ‘Blind’ LLM Trading Benchmarks Still See." 미래 정보를 차단했다고 여겨지는
-    LLM 트레이딩 벤치마크에서 모델이 여전히 무엇을 볼 수 있는지 분석한 연구로,
-    ACM International Conference on AI in Finance 2026에 채택되었습니다.
+    “What ‘Blind’ LLM Trading Benchmarks Still See.” 여러 LLM 종목 순위
+    벤치마크는 티커와 회사명을 익명 라벨로 바꾸면 ‘블라인드’라고 주장합니다.
+    AlphaLeak은 종목·리밸런싱 날짜·수치 피처·실현 수익률을 고정하고 보이는 정체성과
+    뉴스 표현만 바꾸는 짝지은 유용성–연결가능성 설계로 그 주장을 검증합니다.
+  points:
+    - en: "Masking does not hide the stock: an open-ended LLM still names the issuer of 71% of name-masked records, and same-date retrieval recovers 99.8%."
+      ko: "마스킹은 종목을 숨기지 못합니다. 후보 목록 없이도 LLM이 이름을 가린 기록의 71%에서 발행사를 맞히고, 같은 날짜 기사 검색은 99.8%를 복원합니다."
+    - en: "Hiding costs the signal: Theme and Event tags cut exact-stock recovery to about 5% but do not beat a numeric-only baseline on Rank IC."
+      ko: "숨기면 신호도 사라집니다. 테마·이벤트 태그는 종목 복원율을 약 5%로 낮추지만 Rank IC에서 수치 전용 기준선을 넘지 못합니다."
+    - en: "Text is not the only leak: rounded numeric features and released score histories identify stocks even when no news is shown."
+      ko: "텍스트만 새는 것이 아닙니다. 반올림한 수치 피처와 공개된 점수 이력만으로도 뉴스 없이 종목이 식별됩니다."
+  image: /assets/images/projects/alphaleak-audit-scorecard.png
+  image_alt: "Audit scorecard: recovery rates under four attacks for each news representation, next to paired Rank IC over the no-news baseline"
+  image_caption_en: "Audit scorecard. Left: how often each attack recovers the stock or its sector. Right: paired Rank IC over the numeric-only baseline. Only raw news clears zero, and it is fully identifiable."
+  image_caption_ko: "감사 점수표. 왼쪽은 각 공격이 종목이나 섹터를 복원하는 비율, 오른쪽은 수치 전용 기준선 대비 Rank IC입니다. 원문 뉴스만 0을 넘고, 그 경우 종목이 완전히 식별됩니다."
   topics:
-    - en: LLM Agents
-      ko: LLM 에이전트
-    - en: Trading Benchmarks
-      ko: 트레이딩 벤치마크
-    - en: Information Leakage
-      ko: 정보 누출
+    - en: LLM Trading Benchmarks
+      ko: LLM 트레이딩 벤치마크
+    - en: Re-identification
+      ko: 재식별
+    - en: Evaluation Protocols
+      ko: 평가 프로토콜
   links:
     - label: Paper
       label_ko: 논문
       url: /publications/#alphaleak
+
+- id: maq-lab
+  title: Multi-Agent Quant Lab
+  title_ko: Multi-Agent Quant Lab
+  category: Founder & lab leader · Nov. 2025–Present
+  category_ko: 설립 · 랩장 · 2025.11 ~ 현재
+  description_en: >-
+    An open study that uses AI coding agents to build algorithmic trading
+    systems that work in real stock and crypto markets, from paper review and
+    design to implementation and live trading through brokerage and exchange
+    APIs. Two cohorts completed; members from securities firms, consulting and
+    academia. The lab's ICAIF 2026 and MARBLE 2026 papers grew out of this work.
+  description: >-
+    AI 코딩 에이전트를 활용해 실제 주식·크립토 시장에서 작동하는 알고리즘 트레이딩
+    시스템을 논문 리뷰와 설계부터 구현, 증권사·거래소 API 실거래까지 만들어 보는
+    오픈 스터디입니다. 2기까지 운영했고 증권사·컨설팅·학계 멤버가 참여합니다.
+    ICAIF 2026과 MARBLE 2026 논문들이 이 활동에서 나왔습니다.
+  topics:
+    - en: LLM Agents
+      ko: LLM 에이전트
+    - en: Algorithmic Trading
+      ko: 알고리즘 트레이딩
+    - en: Open Study
+      ko: 오픈 스터디
+  links:
+    - label: Lab website
+      label_ko: 랩 홈페이지
+      url: https://multi-agent-quant-lab.github.io/
+    - label: GitHub
+      label_ko: GitHub
+      url: https://github.com/Multi-Agent-Quant-Lab
 
 - id: human-ai-vision
   title: Human & AI Visual Perception
