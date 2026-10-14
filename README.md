@@ -7,6 +7,8 @@ Built with Jekyll and the Minimal Mistakes theme; hosted on GitHub Pages.
 
 - Home: index.html
 - Academic profile and links: _data/profile.yml
+- Publications: _data/publications.yml (rendered at /publications/ and in the home page's selected list)
+- News: _data/news.yml (home page)
 - Project summaries: _data/projects.yml
 - CV: _pages/cv.md and _includes/cv/en.md / _includes/cv/ko.md
 - Navigation: _data/navigation.yml

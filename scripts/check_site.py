@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 DOMAIN = "https://minsuksung.com"
-NAVIGATION = ["/", "/project/", "/cv/"]
+NAVIGATION = ["/", "/publications/", "/project/", "/cv/"]
 PROFILES = [
     "https://orcid.org/0009-0007-2282-6873",
     "https://scholar.google.com/citations?user=_tRU3aIAAAAJ&hl=ko",
@@ -27,6 +27,7 @@ class Page(HTMLParser):
         self.headings = 0
         self.title = ""
         self.in_title = False
+        self.html = html
         self.feed(html)
 
     def handle_starttag(self, tag, attributes):
@@ -113,6 +114,12 @@ def validate(site):
     home = pages.get("/")
     if home and home.title.strip() != "Minsuk Sung · 성민석":
         errors.append(f"Unexpected home title: {home.title.strip()!r}")
+
+    publications = pages.get("/publications/")
+    if publications and publications.html.count('class="academic-publication"') < 11:
+        errors.append("Publications page lists fewer entries than _data/publications.yml")
+    if home and 'class="academic-news"' not in home.html:
+        errors.append("Home page is missing the news section")
 
     for route in RETIRED:
         if route_file(site, route).is_file() or (site / route.lstrip("/")).is_file():

@@ -1,0 +1,88 @@
+# Peer-reviewed publications, newest first. "Minsuk Sung" is highlighted automatically.
+# status: accepted (to appear) · presented · published
+
+- id: alphaleak
+  title: "AlphaLeak: What ‘Blind’ LLM Trading Benchmarks Still See"
+  authors: [Minsuk Sung, Doohwi Cha, Juyeong Lee, Minjae Lee, Donghwa Seo, Seunghan Son, Yoontae Hwang]
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  year: 2026
+  status: accepted
+  selected: true
+
+- id: callrank
+  title: "CallRank: Isolating What Changed in Earnings-Call Q&A for Sector Ranking and Cost-Adjusted Alpha"
+  authors: [Doohwi Cha, Minsuk Sung, Seunghan Son, Juyeong Lee, Donghwa Seo, Minjae Lee, Hyeonjun Yeo, Yoontae Hwang]
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  year: 2026
+  status: accepted
+  selected: true
+
+- id: gerber-threshold
+  title: "Decision-Focused Learning of the Gerber Threshold"
+  authors: [Juyeong Lee, Donghwa Seo, Minjae Lee, Seunghan Son, Minsuk Sung, Doohwi Cha, Yoontae Hwang]
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  year: 2026
+  status: accepted
+
+- id: slipclock
+  title: "SlipClock: A Conditional Displayed-Depth Cost Benchmark for Evaluating Financial AI Strategies in Crypto Futures"
+  authors: [Seunghan Son, Doohwi Cha, Minjae Lee, Juyeong Lee, Minsuk Sung, Donghwa Seo, Yoontae Hwang]
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  year: 2026
+  status: accepted
+
+- id: housing-duration
+  title: "Metropolitan Housing Signals for Treasury Duration Risk Management"
+  authors: [Doohwi Cha, Hyeonjun Yeo, Gyuil Jung, Jeongkyoo You, Minsuk Sung, Donghwa Seo, Minjae Lee, Seunghan Son, Juyeong Lee, Yoontae Hwang]
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  year: 2026
+  status: accepted
+
+- id: nest
+  title: "NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack"
+  authors: [Doohwi Cha, Minsuk Sung, Minjae Lee, Hyeonjun Yeo, Hanhee Kim, Seunghan Son, Donghwa Seo, Juyeong Lee]
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  year: 2026
+  status: presented
+  selected: true
+
+- id: pricing-the-unprovable
+  title: "Pricing the Unprovable: Ambiguity, Turnstile Runs, and the Verifiability Discount in Crypto Protocols"
+  authors: [Doohwi Cha, Hanhee Kim, Hyeonjun Yeo, Minsuk Sung, Minjae Lee, Seunghan Son, Donghwa Seo, Juyeong Lee]
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  year: 2026
+  status: presented
+
+- id: basis-only-funding
+  title: "Basis-Only Funding Is Not Dividend Fair: Settlement Design in Crypto Equity Perpetuals"
+  authors: [Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, Minsuk Sung, Minjae Lee]
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  year: 2026
+  status: presented
+
+- id: cross-venue-agreement
+  title: "When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles"
+  authors: [Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, Minjae Lee, Minsuk Sung]
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  year: 2026
+  status: presented
+
+- id: mobility-gan
+  title: "Generating Human Mobility Route Based on Generative Adversarial Network"
+  authors: [Ha Yoon Song, Moo Sang Baek, Minsuk Sung]
+  venue: "FedCSIS 2019 · Federated Conference on Computer Science and Information Systems · Annals of Computer Science and Information Systems, vol. 18, pp. 91–99"
+  year: 2019
+  status: published
+  links:
+    - label: DOI
+      url: https://doi.org/10.15439/2019F320
+    - label: PDF
+      url: https://annals-csis.org/Volume_18/drp/pdf/320.pdf
+
+- id: visited-stations
+  title: "Prediction on Visited Stations through the Analysis of Individual Movements Data"
+  authors: [Minsuk Sung, Ha Yoon Song]
+  venue: "Korean Institute of Information Scientists and Engineers (KIISE) 2019"
+  venue_ko: "한국정보과학회 2019"
+  year: 2019
+  status: published

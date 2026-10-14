@@ -1,3 +1,28 @@
+- id: alphaleak
+  title: AlphaLeak
+  title_ko: AlphaLeak
+  category: ICAIF 2026 · First-author paper
+  category_ko: ICAIF 2026 · 제1저자 논문
+  description_en: >-
+    "What ‘Blind’ LLM Trading Benchmarks Still See." A study of what LLM trading
+    benchmarks that are meant to be blind to future information still let the
+    model see, accepted at the ACM International Conference on AI in Finance 2026.
+  description: >-
+    "What ‘Blind’ LLM Trading Benchmarks Still See." 미래 정보를 차단했다고 여겨지는
+    LLM 트레이딩 벤치마크에서 모델이 여전히 무엇을 볼 수 있는지 분석한 연구로,
+    ACM International Conference on AI in Finance 2026에 채택되었습니다.
+  topics:
+    - en: LLM Agents
+      ko: LLM 에이전트
+    - en: Trading Benchmarks
+      ko: 트레이딩 벤치마크
+    - en: Information Leakage
+      ko: 정보 누출
+  links:
+    - label: Paper
+      label_ko: 논문
+      url: /publications/#alphaleak
+
 - id: human-ai-vision
   title: Human & AI Visual Perception
   title_ko: 인간과 AI의 시각인지

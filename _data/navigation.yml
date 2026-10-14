@@ -3,6 +3,9 @@ main:
   - title: "Home"
     title_ko: "홈"
     url: /
+  - title: "Publications"
+    title_ko: "논문"
+    url: /publications/
   - title: "Project"
     title_ko: "프로젝트"
     url: /project/

@@ -119,8 +119,8 @@ analytics:
 author:
   name             : "성민석"
   avatar           : "/assets/images/minsuk-sung.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "고려대학교 인공지능학과 석·박사 통합과정. 사람과 인공지능이 세상을 보는 방식의 차이를 연구하고, 설명 가능하고 해석 가능한 AI 분석 방법을 개발합니다. 알고리즘 트레이딩도 공부하며 글로 기록합니다."
-  bio_en           : "Integrated M.S./Ph.D. student in Artificial Intelligence at Korea University. I study how humans and AI see the world differently and develop explainable, interpretable AI methods. I also study algorithmic trading and write about it."
+  bio              : "고려대학교 인공지능학과 박사과정. 사람과 인공지능이 세상을 보는 방식의 차이를 연구하고, 설명 가능하고 해석 가능한 AI 분석 방법을 개발합니다. 알고리즘 트레이딩도 공부하며 글로 기록합니다."
+  bio_en           : "Ph.D. student in Artificial Intelligence at Korea University. I study how humans and AI see the world differently and develop explainable, interpretable AI methods. I also study algorithmic trading and write about it."
   location         : "서울특별시"
   email            : "minsuksung@korea.ac.kr"
   links:

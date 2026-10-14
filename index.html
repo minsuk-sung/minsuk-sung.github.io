@@ -36,6 +36,29 @@ use_math: false
   </ul>
 </section>
 
+<section class="academic-section" aria-labelledby="news-heading">
+  <div class="academic-section__heading">
+    <h2 id="news-heading">{% include localized.html en="News" ko="소식" %}</h2>
+  </div>
+  <ul class="academic-news">
+    {% for item in site.data.news limit: 5 %}
+      <li>
+        <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%Y.%m" }}</time>
+        <p>{% include localized.html en=item.en ko=item.ko %}{% if item.url %} <a href="{{ item.url | relative_url }}">{% include localized.html en="Details" ko="자세히" %} <span aria-hidden="true">↗</span></a>{% endif %}</p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="academic-section" aria-labelledby="publications-heading">
+  <div class="academic-section__heading">
+    <h2 id="publications-heading">{% include localized.html en="Selected publications" ko="주요 논문" %}</h2>
+    <a href="{{ '/publications/' | relative_url }}">{% include localized.html en="All publications" ko="전체 논문" %} <span aria-hidden="true">↗</span></a>
+  </div>
+  {% assign selected = site.data.publications | where: "selected", true %}
+  {% include publication-list.html publications=selected %}
+</section>
+
 <section class="academic-section" aria-labelledby="project-heading">
   <div class="academic-section__heading">
     <h2 id="project-heading">{% include localized.html en="Projects & interests" ko="프로젝트와 관심 주제" %}</h2>

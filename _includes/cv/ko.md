@@ -1,10 +1,10 @@
 ## 연구 관심사
 
-인간과 AI의 시각인지 · 설명 가능한 AI · 비전-언어 모델 · 컴퓨터 비전
+인간과 AI의 시각인지 · 설명 가능한 AI · 비전-언어 모델 · 금융 AI
 
 ## 학력
 
-- **고려대학교 인공지능학과 석·박사 통합과정** — 2020.03 ~ 현재
+- **고려대학교 인공지능학과 박사과정** — 2020.03 ~ 현재
 - **홍익대학교 컴퓨터공학과 학사** — 2014.03 ~ 2020.02
 
 ## 연구 경력
@@ -14,9 +14,23 @@
 - **PRML Lab** — 2020.01 ~ 2020.10  
   강화학습 기반 최적 매매 집행 및 슬리피지 최소화.
 
-## 논문 및 발표
+## 논문
 
-- Ha Yoon Song, Moo Sang Baek, **Minsuk Sung**. “Generating Human Mobility Route Based on Generative Adversarial Network.” **FedCSIS 2019**. [Google Scholar](https://scholar.google.com/citations?user=_tRU3aIAAAAJ&hl=ko)
+### 2026
+
+- **Minsuk Sung**, Doohwi Cha, Juyeong Lee, Minjae Lee, Donghwa Seo, Seunghan Son, Yoontae Hwang. “AlphaLeak: What ‘Blind’ LLM Trading Benchmarks Still See.” **ICAIF 2026** (ACM International Conference on AI in Finance), 채택.
+- Doohwi Cha, **Minsuk Sung**, Seunghan Son, Juyeong Lee, Donghwa Seo, Minjae Lee, Hyeonjun Yeo, Yoontae Hwang. “CallRank: Isolating What Changed in Earnings-Call Q&A for Sector Ranking and Cost-Adjusted Alpha.” **ICAIF 2026**, 채택.
+- Juyeong Lee, Donghwa Seo, Minjae Lee, Seunghan Son, **Minsuk Sung**, Doohwi Cha, Yoontae Hwang. “Decision-Focused Learning of the Gerber Threshold.” **ICAIF 2026**, 채택.
+- Seunghan Son, Doohwi Cha, Minjae Lee, Juyeong Lee, **Minsuk Sung**, Donghwa Seo, Yoontae Hwang. “SlipClock: A Conditional Displayed-Depth Cost Benchmark for Evaluating Financial AI Strategies in Crypto Futures.” **ICAIF 2026**, 채택.
+- Doohwi Cha, Hyeonjun Yeo, Gyuil Jung, Jeongkyoo You, **Minsuk Sung**, Donghwa Seo, Minjae Lee, Seunghan Son, Juyeong Lee, Yoontae Hwang. “Metropolitan Housing Signals for Treasury Duration Risk Management.” **ICAIF 2026**, 채택.
+- Doohwi Cha, **Minsuk Sung**, Minjae Lee, Hyeonjun Yeo, Hanhee Kim, Seunghan Son, Donghwa Seo, Juyeong Lee. “NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack.” **MARBLE 2026** (International Conference on Mathematical Research for Blockchain Economy), Springer Lecture Notes in Operations Research.
+- Doohwi Cha, Hanhee Kim, Hyeonjun Yeo, **Minsuk Sung**, Minjae Lee, Seunghan Son, Donghwa Seo, Juyeong Lee. “Pricing the Unprovable: Ambiguity, Turnstile Runs, and the Verifiability Discount in Crypto Protocols.” **MARBLE 2026**.
+- Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, **Minsuk Sung**, Minjae Lee. “Basis-Only Funding Is Not Dividend Fair: Settlement Design in Crypto Equity Perpetuals.” **MARBLE 2026**.
+- Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, Minjae Lee, **Minsuk Sung**. “When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles.” **MARBLE 2026**.
+
+### 2019
+
+- Ha Yoon Song, Moo Sang Baek, **Minsuk Sung**. “Generating Human Mobility Route Based on Generative Adversarial Network.” **FedCSIS 2019**, Annals of Computer Science and Information Systems, vol. 18, pp. 91–99. [DOI](https://doi.org/10.15439/2019F320)
 - **Minsuk Sung**, Ha Yoon Song. “Prediction on Visited Stations through the Analysis of Individual Movements Data.” **한국정보과학회 2019**.
 
 ## 강의 및 교육

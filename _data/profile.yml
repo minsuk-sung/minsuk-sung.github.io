@@ -1,7 +1,7 @@
 name: Minsuk Sung
 name_ko: 성민석
 position: Ph.D. Student in Artificial Intelligence
-position_ko: 인공지능학과 석·박사 통합과정
+position_ko: 인공지능학과 박사과정
 lab: Cognitive Systems Lab
 lab_url: https://cogsys.korea.ac.kr/
 institution: Korea University
@@ -12,10 +12,12 @@ portrait: /assets/images/minsuk-sung.jpg
 introduction: >-
   I study the differences between human and AI visual perception, and develop
   methods for explaining and interpreting artificial intelligence.
-  I document my research and experiments through technical writing.
+  I also build benchmarks for LLM-based financial AI, with recent papers at
+  ICAIF 2026 and MARBLE 2026.
 introduction_ko: >-
-  사람과 인공지능이 세상을 보는 방식의 차이를 연구합니다.
-  설명 가능하고 해석 가능한 AI 분석 방법을 개발하며, 연구와 실험의 과정을 기술 글로 기록합니다.
+  사람과 인공지능이 세상을 보는 방식의 차이를 연구하고,
+  설명 가능하고 해석 가능한 AI 분석 방법을 개발합니다.
+  LLM 기반 금융 AI를 평가하는 벤치마크도 연구하며, 최근 ICAIF 2026과 MARBLE 2026에 논문을 발표했습니다.
 interests:
   - en: Human & AI Visual Perception
     ko: 인간과 AI의 시각인지
@@ -23,6 +25,8 @@ interests:
     ko: 설명 가능한 AI
   - en: Vision-Language Models
     ko: 비전-언어 모델
+  - en: AI in Finance
+    ko: 금융 AI
 links:
   - label: Email
     label_ko: 이메일

@@ -642,6 +642,123 @@
   color: var(--academic-navy);
 }
 
+.academic-news {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academic-news li {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--academic-line);
+}
+
+.academic-news li:first-child {
+  border-top: 1px solid var(--academic-line);
+}
+
+.academic-news time {
+  flex-shrink: 0;
+  width: 72px;
+  padding-top: 2px;
+  color: var(--academic-muted);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+#main.academic-main .academic-news p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.academic-publication-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academic-publication {
+  margin: 0;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--academic-line);
+  scroll-margin-top: 24px;
+}
+
+.academic-publication:first-child {
+  border-top: 1px solid var(--academic-line);
+}
+
+#main.academic-main .academic-publication h3 {
+  margin: 0 0 6px;
+  font-family: var(--academic-body);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+#main.academic-main .academic-publication__authors {
+  margin: 0 0 4px;
+  color: var(--academic-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.academic-publication__authors strong {
+  color: var(--academic-ink);
+  font-weight: 650;
+}
+
+#main.academic-main .academic-publication__venue {
+  margin: 0;
+  color: var(--academic-muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.academic-publication__status {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 8px;
+  border: 1px solid var(--academic-line);
+  border-radius: 3px;
+  background: var(--academic-surface);
+  color: var(--academic-navy);
+  font-size: 13px;
+  line-height: 1.6;
+  vertical-align: 1px;
+}
+
+.academic-publication__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.academic-publication__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 16px;
+}
+
+.academic-publications {
+  margin-top: 0;
+}
+
+.academic-year {
+  margin-top: 48px;
+}
+
+#main.academic-main .academic-year h2 {
+  margin-bottom: 16px;
+}
+
 .academic-page .page__footer {
   margin-top: 64px;
   border-top: 1px solid var(--academic-line);
@@ -750,6 +867,19 @@
     flex-direction: column;
     gap: 8px;
     padding-block: 20px;
+  }
+
+  .academic-news li {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .academic-news time {
+    width: auto;
+  }
+
+  #main.academic-main .academic-publication h3 {
+    font-size: 18px;
   }
 
   .academic-page-heading {
