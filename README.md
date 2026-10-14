@@ -1,6 +1,6 @@
 # Minsuk Sung · 성민석
 
-Academic homepage, project portfolio, CV, and technical blog at https://minsuksung.com.
+Researcher profile, project portfolio, and CV at https://minsuksung.com.
 Built with Jekyll and the Minimal Mistakes theme; hosted on GitHub Pages.
 
 ## Content
@@ -9,19 +9,18 @@ Built with Jekyll and the Minimal Mistakes theme; hosted on GitHub Pages.
 - Academic profile and links: _data/profile.yml
 - Project summaries: _data/projects.yml
 - CV: _pages/cv.md and _includes/cv/en.md / _includes/cv/ko.md
-- Blog posts: _posts/
 - Navigation: _data/navigation.yml
 - Academic styles: assets/css/academic.css
 
-Keep existing post filenames and categories when updating articles so their public URLs remain stable.
-The older About, tags, categories, search, and feed routes remain available.
+The blog is disabled. Posts are kept in _posts/ but not built (`published: false` in
+_config.yml defaults); the blog, tag, category, search, and feed routes are retired.
 
 ## Language and fonts
 
-The header switches between English and Korean. The initial language follows the
-browser preference; explicit ?lang=en or ?lang=ko links take priority. The selected
-language is retained between pages and reloads. Without JavaScript, the English
-profile and CV remain readable. Blog articles retain their original language.
+The header switches between English and Korean. English is the default; a
+visitor's toggle choice or an explicit ?lang=ko link selects Korean, and the
+selection is retained between pages and reloads. Without JavaScript, the English
+profile and CV remain readable.
 
 Edit both language variants when changing profile/project data, localized template
 labels, or CV Markdown. About reuses the CV content so both pages stay consistent.
@@ -52,14 +51,6 @@ Cloudflare DNS records can use DNS-only CNAME flattening:
 | @ | CNAME | minsuk-sung.github.io | DNS only |
 | www | CNAME | minsuk-sung.github.io | DNS only |
 
-To preserve old blog.minsuksung.com links, create a proxied blog CNAME and a Cloudflare Single Redirect rule:
-
-- Match: http.host eq "blog.minsuksung.com"
-- Dynamic target: concat("https://minsuksung.com", http.request.uri.path)
-- Status: 301
-- Preserve query string: enabled
-
-The blog hostname must be proxied for Cloudflare redirect rules to execute. This redirect is a DNS/account setting, not something the site's CNAME file configures.
 
 ## Design
 

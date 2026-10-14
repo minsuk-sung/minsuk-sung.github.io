@@ -21,8 +21,8 @@
     if (supported(requested)) return requested;
     var saved = savedLanguage();
     if (supported(saved)) return saved;
-    var browserLanguage = (navigator.languages || [navigator.language])[0] || "en";
-    return /^ko\b/i.test(browserLanguage) ? "ko" : "en";
+    // English is the default; Korean is shown only when chosen with the toggle or ?lang=ko.
+    return "en";
   }
 
   function setDocumentLanguage(language) {

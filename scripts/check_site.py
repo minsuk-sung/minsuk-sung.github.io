@@ -7,20 +7,15 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 DOMAIN = "https://minsuksung.com"
-POSTS = [
-    "/blog/random-seed/",
-    "/blog/matplotlib-korean/",
-    "/blog/hummingbot-what-is-market-making/",
-    "/blog/hummingbot-what-is-arbitrage/",
-    "/blog/hummingbot-what-is-cross-exchange-market-making/",
-    "/blog/hummingbot-what-is-inventory-risk/",
-    "/blog/hummingbot-Avellaneda-Stoikov/",
-]
+NAVIGATION = ["/", "/project/", "/cv/"]
 PROFILES = [
     "https://orcid.org/0009-0007-2282-6873",
     "https://scholar.google.com/citations?user=_tRU3aIAAAAJ&hl=ko",
     "https://www.researchgate.net/profile/Minsuk-Sung?ev=hdr_xprf",
 ]
+# The blog is disabled: none of these may be published.
+RETIRED = ["/blog/", "/tags/", "/categories/", "/search/", "/page2/", "/feed.xml",
+           "/MEMO/", "/screenshot.png", "/screenshot-layouts.png", "/staticman.yml"]
 
 
 class Page(HTMLParser):
@@ -31,7 +26,7 @@ class Page(HTMLParser):
         self.canonical = None
         self.headings = 0
         self.title = ""
-        self.robots = ""
+        self.in_title = False
         self.feed(html)
 
     def handle_starttag(self, tag, attributes):
@@ -48,15 +43,13 @@ class Page(HTMLParser):
             self.headings += 1
         if tag == "title":
             self.in_title = True
-        if tag == "meta" and attributes.get("name") == "robots":
-            self.robots = attributes.get("content", "")
 
     def handle_endtag(self, tag):
         if tag == "title":
             self.in_title = False
 
     def handle_data(self, data):
-        if getattr(self, "in_title", False):
+        if self.in_title:
             self.title += data
 
 
@@ -71,7 +64,7 @@ def route_file(site, route):
 
 def validate(site):
     errors = []
-    routes = ["/", "/project/", "/blog/", "/cv/", "/about/", "/tags/", "/categories/", "/search/", "/page2/"] + POSTS
+    routes = NAVIGATION + ["/about/"]
     pages = {}
     for route in routes:
         path = route_file(site, route)
@@ -80,7 +73,7 @@ def validate(site):
             continue
         pages[route] = Page(path.read_text(encoding="utf-8"))
 
-    for route in ["/", "/project/", "/blog/", "/cv/"]:
+    for route in NAVIGATION:
         page = pages.get(route)
         if page is None:
             continue
@@ -88,7 +81,7 @@ def validate(site):
             errors.append(f"Wrong canonical URL on {route}: {page.canonical}")
         if page.headings != 1:
             errors.append(f"Expected one primary heading on {route}, found {page.headings}")
-        for destination in ["/", "/project/", "/blog/", "/cv/"]:
+        for destination in NAVIGATION:
             if destination not in page.links:
                 errors.append(f"Missing navigation on {route}: {destination}")
         for resource in page.resources:
@@ -96,6 +89,8 @@ def validate(site):
             if destination.path.startswith("/") and not destination.netloc:
                 if not route_file(site, destination.path).is_file():
                     errors.append(f"Missing resource on {route}: {resource}")
+            if "lunr" in resource:
+                errors.append(f"Search is disabled but {route} loads {resource}")
 
     for route in ["/", "/cv/"]:
         page = pages.get(route)
@@ -103,15 +98,6 @@ def validate(site):
             for profile in PROFILES:
                 if profile not in page.links:
                     errors.append(f"Missing academic profile on {route}: {profile}")
-
-    blog = pages.get("/blog/")
-    if blog:
-        for post in POSTS:
-            if post not in blog.links:
-                errors.append(f"Article missing from blog index: {post}")
-        for destination in ["/tags/", "/categories/", "/search/", "/feed.xml"]:
-            if destination not in blog.links:
-                errors.append(f"Missing blog discovery link: {destination}")
 
     for route, page in pages.items():
         for href in page.links:
@@ -127,22 +113,16 @@ def validate(site):
     home = pages.get("/")
     if home and home.title.strip() != "Minsuk Sung · 성민석":
         errors.append(f"Unexpected home title: {home.title.strip()!r}")
-    if home and any("lunr" in resource for resource in home.resources):
-        errors.append("Search index should load lazily, not on the home page")
-    legacy = pages.get("/page2/")
-    if legacy and "noindex" not in legacy.robots:
-        errors.append("Legacy /page2/ redirect must be noindex")
-    for route in ["/MEMO/", "/screenshot.png", "/screenshot-layouts.png", "/staticman.yml"]:
-        if route_file(site, route).is_file() or (site / route.lstrip("/")).is_file():
-            errors.append(f"Private repository file published: {route}")
-    sitemap = site / "sitemap.xml"
-    if sitemap.is_file() and "/page2/" in sitemap.read_text(encoding="utf-8"):
-        errors.append("Legacy /page2/ redirect listed in sitemap.xml")
 
-    for filename in ["feed.xml", "sitemap.xml"]:
-        path = site / filename
-        if not path.is_file() or DOMAIN not in path.read_text(encoding="utf-8"):
-            errors.append(f"Missing or outdated domain in {filename}")
+    for route in RETIRED:
+        if route_file(site, route).is_file() or (site / route.lstrip("/")).is_file():
+            errors.append(f"Retired or private route is published: {route}")
+
+    sitemap = site / "sitemap.xml"
+    if not sitemap.is_file() or DOMAIN not in sitemap.read_text(encoding="utf-8"):
+        errors.append("Missing or outdated domain in sitemap.xml")
+    elif "/blog/" in sitemap.read_text(encoding="utf-8"):
+        errors.append("Retired blog routes listed in sitemap.xml")
     return sorted(set(errors))
 
 
@@ -155,4 +135,4 @@ if __name__ == "__main__":
         print(f"FAIL: {failure}")
     if failures:
         raise SystemExit(1)
-    print(f"PASS: academic routes, profiles, discovery links, domain metadata, and {len(POSTS)} preserved articles")
+    print("PASS: academic routes, profiles, navigation, domain metadata, and retired blog routes")
