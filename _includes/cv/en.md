@@ -16,6 +16,13 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 - **PRML Lab** — Jan. 2020–Oct. 2020  
   Reinforcement learning for optimal trade execution and slippage minimization.
 
+## Work experience
+
+- **Eugene Investment & Securities** — Intern, CM Team, Bond Solutions Office, Fixed Income Division — May 2026–Present  
+  Data pipelines and AI tooling for the fixed-income business.
+- **Mirae Asset Daewoo** — Intern — Jan.–Feb. 2021  
+  Financial app reputation analysis and comparative NLP research.
+
 ## Publications
 
 ### 2026
@@ -47,9 +54,8 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 - **FAST CAMPUS** — Teaching assistant for course development
 - **Samsung Electronics DS** — Deep learning leadership training
 
-## Experience & activities
+## Activities
 
-- **Mirae Asset Daewoo internship** — Jan.–Feb. 2021: Financial app reputation analysis and comparative NLP research
 - **BOAZ student data science community, organizing team** — Jan. 2019–Jan. 2020: Introductory crawling and deep learning lectures, and Kaggle workshops
 - **HIARC, Hongik University algorithm club** — Mar. 2018–Feb. 2019
 - Data science training and study groups, including *Hands-On Machine Learning* and *Deep Learning from Scratch*
