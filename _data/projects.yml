@@ -22,10 +22,6 @@
       ko: "숨기면 신호도 사라집니다. 테마·이벤트 태그는 종목 복원율을 약 5%로 낮추지만 Rank IC에서 수치 전용 기준선을 넘지 못합니다."
     - en: "Text is not the only leak: rounded numeric features and released score histories identify stocks even when no news is shown."
       ko: "텍스트만 새는 것이 아닙니다. 반올림한 수치 피처와 공개된 점수 이력만으로도 뉴스 없이 종목이 식별됩니다."
-  image: /assets/images/projects/alphaleak-audit-scorecard.png
-  image_alt: "Audit scorecard: recovery rates under four attacks for each news representation, next to paired Rank IC over the no-news baseline"
-  image_caption_en: "Audit scorecard. Left: how often each attack recovers the stock or its sector. Right: paired Rank IC over the numeric-only baseline. Only raw news clears zero, and it is fully identifiable."
-  image_caption_ko: "감사 점수표. 왼쪽은 각 공격이 종목이나 섹터를 복원하는 비율, 오른쪽은 수치 전용 기준선 대비 Rank IC입니다. 원문 뉴스만 0을 넘고, 그 경우 종목이 완전히 식별됩니다."
   topics:
     - en: LLM Trading Benchmarks
       ko: LLM 트레이딩 벤치마크
@@ -41,8 +37,8 @@
 - id: maq-lab
   title: Multi-Agent Quant Lab
   title_ko: Multi-Agent Quant Lab
-  category: Founder & lab leader · Nov. 2025–Present
-  category_ko: 설립 · 랩장 · 2025.11 ~ 현재
+  category: Lab leader · Nov. 2025–Present
+  category_ko: 랩장 · 2025.11 ~ 현재
   description_en: >-
     An open study that uses AI coding agents to build algorithmic trading
     systems that work in real stock and crypto markets, from paper review and
