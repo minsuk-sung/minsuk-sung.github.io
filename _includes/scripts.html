@@ -10,7 +10,11 @@
   {%- assign search_provider = site.search_provider | default: "lunr" -%}
   {%- case search_provider -%}
     {%- when "lunr" -%}
-      {% include_cached search/lunr-search-scripts.html %}
+      {% if page.layout == "search" %}
+        {% include_cached search/lunr-search-scripts.html %}
+      {% else %}
+        {% include_cached search/lunr-lazy-scripts.html %}
+      {% endif %}
     {%- when "google" -%}
       {% include_cached search/google-search-scripts.html %}
     {%- when "algolia" -%}
@@ -30,7 +34,7 @@
 <!-- MathJax 추가 -->
 {% if page.use_math %}
 <script type="text/javascript" async
-    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML">
+    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML">
 </script>
 
 <script type="text/x-mathjax-config">

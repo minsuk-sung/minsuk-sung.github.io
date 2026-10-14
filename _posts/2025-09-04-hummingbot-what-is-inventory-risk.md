@@ -1,5 +1,6 @@
 ---
-title: "What is Inventory Risk?"
+title: "인벤토리 리스크란 무엇인가요?"
+excerpt: "마켓 메이커가 떠안는 인벤토리 리스크의 개념과 이를 관리하는 방법을 정리한 Hummingbot Academy 번역 글입니다."
 categories:
   - blog
 tags:
@@ -506,6 +507,6 @@ See you all next week!
 
 > 마켓 메이킹의 본질은 단기적인 거래를 반복하며 작은 스프레드를 포착하는 것이지만, 재고 리스크를 통제하는 능력이야말로 장기적으로 시장에서 살아남는 힘이 됩니다. 꾸준히 데이터를 기록·분석하고, 시장 상황과 전략을 함께 점검해 나간다면 더욱 탄탄한 트레이딩 운영이 가능할 것입니다.
 
-# 참고자료
+## 참고자료
 - https://github.com/hummingbot/hummingbot
 - https://hummingbot.org/blog/what-is-inventory-risk

@@ -30,6 +30,8 @@ class Page(HTMLParser):
         self.resources = []
         self.canonical = None
         self.headings = 0
+        self.title = ""
+        self.robots = ""
         self.feed(html)
 
     def handle_starttag(self, tag, attributes):
@@ -44,6 +46,18 @@ class Page(HTMLParser):
             self.resources.append(attributes.get("href", ""))
         if tag == "h1":
             self.headings += 1
+        if tag == "title":
+            self.in_title = True
+        if tag == "meta" and attributes.get("name") == "robots":
+            self.robots = attributes.get("content", "")
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+
+    def handle_data(self, data):
+        if getattr(self, "in_title", False):
+            self.title += data
 
 
 def route_file(site, route):
@@ -109,6 +123,21 @@ def validate(site):
                 continue
             if not route_file(site, destination.path).is_file():
                 errors.append(f"Broken internal link on {route}: {href}")
+
+    home = pages.get("/")
+    if home and home.title.strip() != "Minsuk Sung · 성민석":
+        errors.append(f"Unexpected home title: {home.title.strip()!r}")
+    if home and any("lunr" in resource for resource in home.resources):
+        errors.append("Search index should load lazily, not on the home page")
+    legacy = pages.get("/page2/")
+    if legacy and "noindex" not in legacy.robots:
+        errors.append("Legacy /page2/ redirect must be noindex")
+    for route in ["/MEMO/", "/screenshot.png", "/screenshot-layouts.png", "/staticman.yml"]:
+        if route_file(site, route).is_file() or (site / route.lstrip("/")).is_file():
+            errors.append(f"Private repository file published: {route}")
+    sitemap = site / "sitemap.xml"
+    if sitemap.is_file() and "/page2/" in sitemap.read_text(encoding="utf-8"):
+        errors.append("Legacy /page2/ redirect listed in sitemap.xml")
 
     for filename in ["feed.xml", "sitemap.xml"]:
         path = site / filename

@@ -17,7 +17,7 @@
     </h3>
     {% if author.bio %}
       <div class="author__bio p-note" itemprop="description">
-        {{ author.bio | markdownify }}
+        {% if author.bio_en %}<p>{% include localized.html en=author.bio_en ko=author.bio %}</p>{% else %}{{ author.bio | markdownify }}{% endif %}
       </div>
     {% endif %}
   </div>

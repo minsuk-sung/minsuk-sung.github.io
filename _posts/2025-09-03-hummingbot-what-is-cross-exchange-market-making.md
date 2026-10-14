@@ -1,5 +1,6 @@
 ---
-title: "What is Cross Exchange Market Making?"
+title: "교차 거래소 마켓 메이킹이란 무엇인가요?"
+excerpt: "두 거래소의 호가 차이를 이용해 유동성을 공급하는 교차 거래소 마켓 메이킹 전략을 정리한 Hummingbot Academy 번역 글입니다."
 categories:
   - blog
 tags:
@@ -7,8 +8,6 @@ tags:
   - market-making
   - algorithm-trading
 ---
-# 교차 거래소 마켓 메이킹이란 무엇인가요?
-
 ![](https://hummingbot.org/blog/what-is-cross-exchange-market-making/cover.webp)
 
 저희 교육 센터에 다시 오신 것을 환영합니다. 이곳에서 저희는 여러분이 마켓 메이킹, 차익거래, 그리고 알고리즘 트레이딩과 관련된 모든 것을 배우는 데 도움을 드리고자 합니다.
@@ -461,6 +460,6 @@ See you soon, and I wish you all a profitable trading session!
 
 </details>
 
-# 참고자료
+## 참고자료
 - https://github.com/hummingbot/hummingbot
 - https://hummingbot.org/blog/what-is-cross-exchange-market-making

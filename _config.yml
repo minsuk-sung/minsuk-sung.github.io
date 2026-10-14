@@ -119,7 +119,8 @@ analytics:
 author:
   name             : "성민석"
   avatar           : "/assets/images/minsuk-sung.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "안녕하세요. 고려대학교 인공지능학과 박사과정 성민석입니다. 사람과 인공지능의 차이점을 연구하고, 설명가능하고 해석가능한 인공지능 분석 방법을 개발합니다. 마지막으로 주식과 크립토 시장에서 알고리즘 트레이딩을 개발하는 사람입니다."
+  bio              : "고려대학교 인공지능학과 석·박사 통합과정. 사람과 인공지능이 세상을 보는 방식의 차이를 연구하고, 설명 가능하고 해석 가능한 AI 분석 방법을 개발합니다. 알고리즘 트레이딩도 공부하며 글로 기록합니다."
+  bio_en           : "Integrated M.S./Ph.D. student in Artificial Intelligence at Korea University. I study how humans and AI see the world differently and develop explainable, interpretable AI methods. I also study algorithmic trading and write about it."
   location         : "서울특별시"
   email            : "minsuksung@korea.ac.kr"
   links:
@@ -204,6 +205,10 @@ exclude:
   - package-lock.json
   - Rakefile
   - README
+  - MEMO.md
+  - screenshot.png
+  - screenshot-layouts.png
+  - staticman.yml
   - tmp
   - scripts
   - /docs # ignore Minimal Mistakes /docs

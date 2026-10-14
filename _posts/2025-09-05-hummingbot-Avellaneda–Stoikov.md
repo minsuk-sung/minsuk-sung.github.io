@@ -1,5 +1,6 @@
 ---
-title: "Guide to the Avellaneda & Stoikov Strategy"
+title: "Avellaneda & Stoikov 전략 가이드"
+excerpt: "예약 가격과 최적 스프레드를 수식으로 설명하는 Avellaneda & Stoikov 마켓 메이킹 모델과 Hummingbot 구현을 정리한 글입니다."
 categories:
   - blog
 tags:
@@ -7,8 +8,6 @@ tags:
   - market-making
   - algorithm-trading
 ---
-# Avellaneda & Stoikov 전략 가이드
-
 ![](https://hummingbot.org/blog/guide-to-the-avellaneda-stoikov-strategy/cover.webp)
 
 Hummingbot 아카데미에 다시 오신 것을 환영합니다!
@@ -210,7 +209,7 @@ Hummingbot의 추가 설정에는 `closing_time`(세션 기간)과 `volatility_b
 <details>
 <summary><a href='https://hummingbot.org/strategies/avellaneda-market-making'>Show original (English)</a></summary>
 
-# Guide to the Avellaneda & Stoikov Strategy
+## Guide to the Avellaneda & Stoikov Strategy
 
 ![](https://hummingbot.org/blog/guide-to-the-avellaneda-stoikov-strategy/cover.webp)
 
@@ -392,7 +391,7 @@ Join our Discord channel to engage with fellow market makers and arbitrageurs. F
 
 </details>
 
-# 참고자료
+## 참고자료
 - https://hummingbot.org/strategies/avellaneda-market-making
 - https://hummingbot.org/blog/guide-to-the-avellaneda--stoikov-strategy/
 - [A comprehensive guide to Avellaneda & Stoikov’s market-making strategy](https://medium.com/hummingbot/a-comprehensive-guide-to-avellaneda-stoikovs-market-making-strategy-102d64bf5df6)

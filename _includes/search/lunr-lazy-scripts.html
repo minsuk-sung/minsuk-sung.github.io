@@ -1,0 +1,30 @@
+{% assign lang = site.locale | slice: 0,2 | default: "en" %}
+{% case lang %}
+{% when "gr" %}
+  {% assign lang = "gr" %}
+{% else %}
+  {% assign lang = "en" %}
+{% endcase %}
+<script>
+  // The search index is large, so it is fetched the first time search is opened.
+  (function () {
+    var sources = [
+      "{{ '/assets/js/lunr/lunr.min.js' | relative_url }}",
+      "{{ '/assets/js/lunr/lunr-store.js' | relative_url }}",
+      "{{ '/assets/js/lunr/lunr-' | append: lang | append: '.js' | relative_url }}"
+    ];
+    var requested = false;
+    function load(index) {
+      if (index >= sources.length) return;
+      var script = document.createElement("script");
+      script.src = sources[index];
+      script.onload = function () { load(index + 1); };
+      document.body.appendChild(script);
+    }
+    document.addEventListener("click", function (event) {
+      if (requested || !event.target.closest || !event.target.closest(".search__toggle")) return;
+      requested = true;
+      load(0);
+    }, true);
+  }());
+</script>

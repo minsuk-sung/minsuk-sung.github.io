@@ -1,5 +1,6 @@
 ---
-title: "What is Arbitrage?"
+title: "차익거래란 무엇인가요?"
+excerpt: "거래소 간 가격 차이를 이용하는 차익거래의 원리와 위험, Hummingbot에서의 활용을 정리한 Hummingbot Academy 번역 글입니다."
 categories:
   - blog
 tags:
@@ -7,8 +8,6 @@ tags:
   - arbitrage
   - algorithm-trading
 ---
-# 차익거래란 무엇인가요?
-
 ![](https://hummingbot.org/blog/what-is-arbitrage/cover.webp)
 
 지난주 저희는 Hummingbot 아카데미의 [첫 번째 글](/blog/hummingbot-what-is-market-making/)로 마켓 메이킹에 대한 소개를 다루었으며, 오늘은 다음 질문에 답하기 위해 차익거래(Arbitrage)에 대해 논의합니다:
@@ -169,7 +168,7 @@ CEX 모델은 전통적인 금융 시장에 이미 존재하는 것을 반영한
 
 ![](https://hummingbot.org/blog/what-is-arbitrage/cover.webp)
 
-# Welcome to Hummingbot Academy!
+## Welcome to Hummingbot Academy!
 
 Last week we published the [first article](/blog/hummingbot-what-is-market-making/) of the Hummingbot Academy, covering an introduction to what is Market Making, and today we discuss Arbitrage in order to answer the following questions:
 
@@ -319,6 +318,6 @@ See you soon, and I wish you all a profitable trading session!
 
 </details>
 
-# 참고자료
+## 참고자료
 - https://github.com/hummingbot/hummingbot
 - https://hummingbot.org/blog/what-is-arbitrage

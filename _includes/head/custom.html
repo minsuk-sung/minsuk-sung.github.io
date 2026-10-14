@@ -4,6 +4,7 @@
 <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
 {% if page.redirect_to %}
+  <meta name="robots" content="noindex">
   <meta http-equiv="refresh" content="0;url={{ page.redirect_to | relative_url }}">
 {% endif %}
 
