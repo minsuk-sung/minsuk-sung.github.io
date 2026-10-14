@@ -7,6 +7,8 @@
   venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
   year: 2026
   status: accepted
+  note: Oral
+  note_ko: 구두 발표
   selected: true
 
 - id: callrank
@@ -15,6 +17,8 @@
   venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
   year: 2026
   status: accepted
+  note: Oral
+  note_ko: 구두 발표
   selected: true
 
 - id: gerber-threshold
@@ -23,6 +27,8 @@
   venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
   year: 2026
   status: accepted
+  note: Oral
+  note_ko: 구두 발표
 
 - id: slipclock
   title: "SlipClock: A Conditional Displayed-Depth Cost Benchmark for Evaluating Financial AI Strategies in Crypto Futures"
@@ -34,6 +40,13 @@
 - id: housing-duration
   title: "Metropolitan Housing Signals for Treasury Duration Risk Management"
   authors: [Doohwi Cha, Hyeonjun Yeo, Gyuil Jung, Jeongkyoo You, Minsuk Sung, Donghwa Seo, Minjae Lee, Seunghan Son, Juyeong Lee, Yoontae Hwang]
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  year: 2026
+  status: accepted
+
+- id: division-of-research
+  title: "The Division of Research: Information Access and Independent-Book Capacity in LLM Investment Teams"
+  # Author order to be confirmed; the authors line is omitted until then.
   venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
   year: 2026
   status: accepted

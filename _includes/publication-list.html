@@ -3,7 +3,7 @@
   {% for pub in include.publications %}
     <li class="academic-publication" id="{{ pub.id }}">
       <h3>{{ pub.title | escape }}</h3>
-      <p class="academic-publication__authors">{% for author in pub.authors %}{% if author == site.data.profile.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      {% if pub.authors %}<p class="academic-publication__authors">{% for author in pub.authors %}{% if author == site.data.profile.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
       <p class="academic-publication__venue">
         {% if pub.venue_ko %}{% include localized.html en=pub.venue ko=pub.venue_ko %}{% else %}{{ pub.venue | escape }}{% endif %}
         {% if pub.status == "accepted" %}<span class="academic-publication__status">{% include localized.html en="Accepted · to appear" ko="채택 · 출판 예정" %}</span>{% endif %}

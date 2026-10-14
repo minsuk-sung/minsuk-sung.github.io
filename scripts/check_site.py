@@ -116,7 +116,7 @@ def validate(site):
         errors.append(f"Unexpected home title: {home.title.strip()!r}")
 
     publications = pages.get("/publications/")
-    if publications and publications.html.count('class="academic-publication"') < 13:
+    if publications and publications.html.count('class="academic-publication"') < 14:
         errors.append("Publications page lists fewer entries than _data/publications.yml")
     if home and 'class="academic-news"' not in home.html:
         errors.append("Home page is missing the news section")
