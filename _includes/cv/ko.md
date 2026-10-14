@@ -27,6 +27,8 @@
 - Doohwi Cha, Hanhee Kim, Hyeonjun Yeo, **Minsuk Sung**, Minjae Lee, Seunghan Son, Donghwa Seo, Juyeong Lee. “Pricing the Unprovable: Ambiguity, Turnstile Runs, and the Verifiability Discount in Crypto Protocols.” **MARBLE 2026**.
 - Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, **Minsuk Sung**, Minjae Lee. “Basis-Only Funding Is Not Dividend Fair: Settlement Design in Crypto Equity Perpetuals.” **MARBLE 2026**.
 - Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, Minjae Lee, **Minsuk Sung**. “When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles.” **MARBLE 2026**.
+- Youhyun Sung, **Minsuk Sung**, Claus-Christian Carbon, Christian Wallraven. “Art Wins: Higher Valuation Responses to Op Art Compared to Matched Optical Illusions.” **ECVP 2026** (48th European Conference on Visual Perception), 포스터.
+- Youhyun Sung, **Minsuk Sung**, Claus-Christian Carbon, Christian Wallraven. “Does Spatial Ambiguity Contribute to Aesthetic Preference? Evidence from Op Art and Matched Control Stimuli.” **VSAC 2026** (Visual Science of Art Conference), 구두 발표; 초록은 *Art & Perception*에 게재 예정.
 
 ### 2019
 

@@ -67,6 +67,25 @@
   year: 2026
   status: presented
 
+- id: art-wins
+  title: "Art Wins: Higher Valuation Responses to Op Art Compared to Matched Optical Illusions"
+  authors: [Youhyun Sung, Minsuk Sung, Claus-Christian Carbon, Christian Wallraven]
+  venue: "ECVP 2026 · 48th European Conference on Visual Perception, Bournemouth, UK"
+  year: 2026
+  status: presented
+  note: Poster
+  note_ko: 포스터
+
+- id: spatial-ambiguity
+  title: "Does Spatial Ambiguity Contribute to Aesthetic Preference? Evidence from Op Art and Matched Control Stimuli"
+  authors: [Youhyun Sung, Minsuk Sung, Claus-Christian Carbon, Christian Wallraven]
+  venue: "VSAC 2026 · Visual Science of Art Conference, King’s College London, UK · abstract to appear in Art & Perception"
+  year: 2026
+  status: presented
+  note: Oral presentation
+  note_ko: 구두 발표
+  selected: true
+
 - id: mobility-gan
   title: "Generating Human Mobility Route Based on Generative Adversarial Network"
   authors: [Ha Yoon Song, Moo Sang Baek, Minsuk Sung]

@@ -8,6 +8,7 @@
         {% if pub.venue_ko %}{% include localized.html en=pub.venue ko=pub.venue_ko %}{% else %}{{ pub.venue | escape }}{% endif %}
         {% if pub.status == "accepted" %}<span class="academic-publication__status">{% include localized.html en="Accepted · to appear" ko="채택 · 출판 예정" %}</span>{% endif %}
         {% if pub.status == "presented" %}<span class="academic-publication__status">{% include localized.html en="Presented" ko="발표" %}</span>{% endif %}
+        {% if pub.note %}{% assign note_ko = pub.note_ko | default: pub.note %}<span class="academic-publication__status">{% include localized.html en=pub.note ko=note_ko %}</span>{% endif %}
       </p>
       {% if pub.links %}
         <div class="academic-publication__links">
