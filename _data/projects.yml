@@ -37,19 +37,23 @@
 - id: maq-lab
   title: Multi-Agent Quant Lab
   title_ko: Multi-Agent Quant Lab
-  category: Lab leader · Nov. 2025–Present
-  category_ko: 랩장 · 2025.11 ~ 현재
+  category: Founder & lab leader · Nov. 2025–Present
+  category_ko: 설립 · 랩장 · 2025.11 ~ 현재
   description_en: >-
-    An open study that uses AI coding agents to build algorithmic trading
-    systems that work in real stock and crypto markets, from paper review and
-    design to implementation and live trading through brokerage and exchange
-    APIs. Two cohorts completed; members from securities firms, consulting and
-    academia. The lab's ICAIF 2026 and MARBLE 2026 papers grew out of this work.
+    An open study I started at Modulabs in November 2025 as the Multi-Agent LLM
+    Trading Lab, to learn multi-agent LLM systems together and apply them to
+    finance. Members use AI coding agents to build algorithmic trading systems
+    for real stock and crypto markets, from paper review and design to
+    implementation and live trading through brokerage and exchange APIs. Two
+    cohorts completed; members from securities firms, consulting and academia.
+    The lab's ICAIF 2026 and MARBLE 2026 papers grew out of this work.
   description: >-
+    2025년 11월 모두의연구소에서 Multi-Agent LLM Trading LAB으로 시작한 오픈
+    스터디입니다. 멀티 에이전트 LLM을 함께 배우고 금융 AI에 적용하는 것이 목표였고,
     AI 코딩 에이전트를 활용해 실제 주식·크립토 시장에서 작동하는 알고리즘 트레이딩
-    시스템을 논문 리뷰와 설계부터 구현, 증권사·거래소 API 실거래까지 만들어 보는
-    오픈 스터디입니다. 2기까지 운영했고 증권사·컨설팅·학계 멤버가 참여합니다.
-    ICAIF 2026과 MARBLE 2026 논문들이 이 활동에서 나왔습니다.
+    시스템을 논문 리뷰와 설계부터 구현, 증권사·거래소 API 실거래까지 만들어 봅니다.
+    2기까지 운영했고 증권사·컨설팅·학계 멤버가 참여합니다. ICAIF 2026과 MARBLE 2026
+    논문들이 이 활동에서 나왔습니다.
   topics:
     - en: LLM Agents
       ko: LLM 에이전트
@@ -64,6 +68,9 @@
     - label: GitHub
       label_ko: GitHub
       url: https://github.com/Multi-Agent-Quant-Lab
+    - label: Modulabs
+      label_ko: 모두의연구소
+      url: https://modulabs.co.kr/labs/625
 
 - id: human-ai-vision
   title: Human & AI Visual Perception

@@ -9,8 +9,8 @@
 
 ## 연구 경력
 
-- **Multi-Agent Quant Lab (MAQ Lab)** — 랩장, 2025.11 ~ 현재  
-  AI 코딩 에이전트로 실거래 가능한 알고리즘 트레이딩 시스템을 만드는 오픈 스터디, 2기 운영 완료. ICAIF 2026·MARBLE 2026 논문 발표. [홈페이지](https://multi-agent-quant-lab.github.io/)
+- **Multi-Agent Quant Lab (MAQ Lab)** — 설립·랩장, 2025.11 ~ 현재  
+  모두의연구소 Multi-Agent LLM Trading LAB으로 시작. AI 코딩 에이전트로 실거래 가능한 알고리즘 트레이딩 시스템을 만드는 오픈 스터디, 2기 운영 완료. ICAIF 2026·MARBLE 2026 논문 발표. [홈페이지](https://multi-agent-quant-lab.github.io/)
 - **Cognitive Systems Lab** — 2020.11 ~ 현재  
   인간 유사 객체 탐지 연구. 지도교수: [Christian Wallraven](https://scholar.google.com/citations?user=VJuuzLwAAAAJ&hl=en).
 - **PRML Lab** — 2020.01 ~ 2020.10  
@@ -19,7 +19,7 @@
 ## 경력
 
 - **유진투자증권** — 채권금융본부 채권솔루션실 CM팀 인턴 — 2026.05 ~ 현재  
-  채권 비즈니스를 위한 데이터 파이프라인과 AI 도구 개발.
+  LLM을 바탕으로 국내외 채권 시장의 방대하고 다양한 데이터를 수집·분석하고, 이를 바탕으로 국고채 장전 시황 생성, 수급 분석 대시보드 제작, AI 기반 트레이딩 전략 개발.
 - **미래에셋대우** — 인턴 — 2021.01 ~ 2021.02  
   금융 앱 평판 분석 및 NLP 비교 연구.
 

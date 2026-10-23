@@ -9,8 +9,8 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 
 ## Research experience
 
-- **Multi-Agent Quant Lab (MAQ Lab)** — Lab leader, Nov. 2025–Present  
-  Open study building live-ready algorithmic trading systems with AI coding agents; two cohorts completed. Papers at ICAIF 2026 and MARBLE 2026. [Website](https://multi-agent-quant-lab.github.io/)
+- **Multi-Agent Quant Lab (MAQ Lab)** — Founder & lab leader, Nov. 2025–Present  
+  Started at Modulabs as the Multi-Agent LLM Trading Lab; an open study building live-ready algorithmic trading systems with AI coding agents, two cohorts completed. Papers at ICAIF 2026 and MARBLE 2026. [Website](https://multi-agent-quant-lab.github.io/)
 - **Cognitive Systems Lab** — Nov. 2020–Present  
   Human-like object detection. Advisor: [Christian Wallraven](https://scholar.google.com/citations?user=VJuuzLwAAAAJ&hl=en).
 - **PRML Lab** — Jan. 2020–Oct. 2020  
@@ -19,7 +19,7 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 ## Work experience
 
 - **Eugene Investment & Securities** — Intern, CM Team, Bond Solutions Office, Fixed Income Division — May 2026–Present  
-  Data pipelines and AI tooling for the fixed-income business.
+  LLM-based collection and analysis of large, diverse domestic and overseas bond-market data; generating pre-market commentary on Korea Treasury Bonds, building supply–demand analysis dashboards, and developing AI-driven trading strategies.
 - **Mirae Asset Daewoo** — Intern — Jan.–Feb. 2021  
   Financial app reputation analysis and comparative NLP research.
 
