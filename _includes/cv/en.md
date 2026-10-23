@@ -47,11 +47,11 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 
 ## Teaching & service
 
-- **NAVER Boostcamp, cohorts 1–8** — 2021–Present: Teaching assistant for competition development and lecture content review
+- **NAVER Boostcamp AI Tech, cohorts 1–8** — 2021–Present: Teaching assistant for competition development and lecture content review
 - **Intel Korea** — 2019–2023: Object detection, image classification, and OpenVINO conversion workshops
-- **SK company-wide AI training for new employees** — Jan. 2021: Teaching assistant for machine learning and deep learning fundamentals
-- **National Information Society Agency (NIA)** — Analytics infrastructure training
-- **FAST CAMPUS** — Teaching assistant for course development
+- **National Information Society Agency (NIA), K-ICT Big Data Center** — Aug. 2022: Instructor, deep learning course for public officials (3 days, 21 hours), from Python basics to introductory deep learning
+- **National Information Society Agency (NIA), K-ICT Big Data Center** — Aug. 2021: Instructor, AI training on analytics infrastructure for working professionals (3 days, 21 hours), from Python basics to introductory machine learning
+- **FAST CAMPUS** — Jan. 2021: Teaching assistant for SK's company-wide machine learning training for new employees
 - **Samsung Electronics DS** — Deep learning leadership training
 
 ## Activities
