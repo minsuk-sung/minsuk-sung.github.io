@@ -10,6 +10,8 @@
   note: Oral
   note_ko: 구두 발표
   selected: true
+  summary_en: "Audits whether LLM stock-ranking benchmarks that mask tickers and company names are actually blind: with the stock, date, numeric features and returns held fixed, masked records are still re-identified at high rates, and representations that do hide the stock add no measurable signal over numbers alone."
+  summary_ko: "티커와 회사명을 가린 LLM 종목 순위 벤치마크가 정말 ‘블라인드’인지 검증합니다. 종목·날짜·수치 피처·수익률을 고정해도 가린 기록은 높은 비율로 재식별되고, 종목을 실제로 숨기는 표현은 수치만 쓴 기준선보다 나은 신호를 주지 못합니다."
 
 - id: callrank
   title: "CallRank: Isolating What Changed in Earnings-Call Q&A for Sector Ranking and Cost-Adjusted Alpha"
@@ -20,6 +22,12 @@
   note: Oral
   note_ko: 구두 발표
   selected: true
+  summary_en: "Measures how each firm's earnings-call Q&A changes relative to its earlier calls, ranks sectors on that change, and evaluates the strategy after trading costs."
+  summary_ko: "각 기업의 실적 발표 Q&A가 이전 발표 대비 얼마나 달라졌는지 측정해 섹터 순위를 매기고, 거래비용을 반영해 전략을 평가합니다."
+  links:
+    - label: Code
+      label_ko: 코드
+      url: https://github.com/DoohwiCha/CallRank-ICAIF2026
 
 - id: gerber-threshold
   title: "Decision-Focused Learning of the Gerber Threshold"
@@ -43,13 +51,27 @@
   venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
   year: 2026
   status: accepted
+  note: Poster
+  note_ko: 포스터
+  summary_en: "Builds a walk-forward risk warning from metropolitan housing data, links it to a bounded Treasury-duration rule, and tests whether it reduces losses against a 3–5-year Treasury benchmark after costs."
+  summary_ko: "대도시 주택 데이터로 워크포워드 위험 경보를 만들고 이를 제한된 국채 듀레이션 규칙에 연결해, 거래비용 반영 후 3–5년 국채 벤치마크 대비 손실을 줄이는지 검증합니다."
+  links:
+    - label: Code
+      label_ko: 코드
+      url: https://github.com/DoohwiCha/MetroGuard
 
 - id: division-of-research
   title: "The Division of Research: Information Access and Independent-Book Capacity in LLM Investment Teams"
-  # Author order to be confirmed; the authors line is omitted until then.
+  authors: [Doohwi Cha, Minjae Lee, Minsuk Sung, Juyeong Lee, Donghwa Seo, Seunghan Son, Yoontae Hwang]
   venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
   year: 2026
   status: accepted
+  summary_en: "In a seven-model LLM investment team, shared information yields about two effective independent portfolios; splitting information access raises this to about four while cutting prompt tokens by 68%. The study measures proposal diversity, not returns."
+  summary_ko: "7개 모델로 구성된 LLM 투자팀에서 모든 모델에 같은 정보를 주면 유효 독립 포트폴리오가 약 2개에 그치지만, 정보 접근을 나누면 약 4개로 늘고 프롬프트 토큰은 68% 줄어듭니다. 수익률이 아니라 제안의 다양성을 측정한 연구입니다."
+  links:
+    - label: Code
+      label_ko: 코드
+      url: https://github.com/DoohwiCha/the-division-of-research
 
 - id: nest
   title: "NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack"
