@@ -4,7 +4,7 @@
 - id: alphaleak
   title: "AlphaLeak: What ‘Blind’ LLM Trading Benchmarks Still See"
   authors: [Minsuk Sung, Doohwi Cha, Juyeong Lee, Minjae Lee, Donghwa Seo, Seunghan Son, Yoontae Hwang]
-  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy · main track"
   year: 2026
   status: accepted
   note: Oral
@@ -16,7 +16,7 @@
 - id: callrank
   title: "CallRank: Isolating What Changed in Earnings-Call Q&A for Sector Ranking and Cost-Adjusted Alpha"
   authors: [Doohwi Cha, Minsuk Sung, Seunghan Son, Juyeong Lee, Donghwa Seo, Minjae Lee, Hyeonjun Yeo, Yoontae Hwang]
-  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy · main track"
   year: 2026
   status: accepted
   note: Oral
@@ -32,7 +32,7 @@
 - id: gerber-threshold
   title: "Decision-Focused Learning of the Gerber Threshold"
   authors: [Juyeong Lee, Donghwa Seo, Minjae Lee, Seunghan Son, Minsuk Sung, Doohwi Cha, Yoontae Hwang]
-  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy · main track"
   year: 2026
   status: accepted
   note: Oral
@@ -41,14 +41,14 @@
 - id: slipclock
   title: "SlipClock: A Conditional Displayed-Depth Cost Benchmark for Evaluating Financial AI Strategies in Crypto Futures"
   authors: [Seunghan Son, Doohwi Cha, Minjae Lee, Juyeong Lee, Minsuk Sung, Donghwa Seo, Yoontae Hwang]
-  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy · main track"
   year: 2026
   status: accepted
 
 - id: housing-duration
   title: "Metropolitan Housing Signals for Treasury Duration Risk Management"
   authors: [Doohwi Cha, Hyeonjun Yeo, Gyuil Jung, Jeongkyoo You, Minsuk Sung, Donghwa Seo, Minjae Lee, Seunghan Son, Juyeong Lee, Yoontae Hwang]
-  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy · main track"
   year: 2026
   status: accepted
   note: Poster
@@ -63,7 +63,7 @@
 - id: division-of-research
   title: "The Division of Research: Information Access and Independent-Book Capacity in LLM Investment Teams"
   authors: [Doohwi Cha, Minjae Lee, Minsuk Sung, Juyeong Lee, Donghwa Seo, Seunghan Son, Yoontae Hwang]
-  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy"
+  venue: "ICAIF 2026 · 7th ACM International Conference on AI in Finance, Milan, Italy · main track"
   year: 2026
   status: accepted
   summary_en: "In a seven-model LLM investment team, shared information yields about two effective independent portfolios; splitting information access raises this to about four while cutting prompt tokens by 68%. The study measures proposal diversity, not returns."
@@ -74,9 +74,9 @@
       url: https://github.com/DoohwiCha/the-division-of-research
 
 - id: nest
-  title: "NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack"
+  title: "NEST: BTC-Unit Wipeout Thresholds for Crypto-Treasury Leveraged ETFs"
   authors: [Doohwi Cha, Minsuk Sung, Minjae Lee, Hyeonjun Yeo, Hanhee Kim, Seunghan Son, Donghwa Seo, Juyeong Lee]
-  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer proceedings, to appear"
   year: 2026
   status: presented
   selected: true
@@ -84,21 +84,21 @@
 - id: pricing-the-unprovable
   title: "Pricing the Unprovable: Ambiguity, Turnstile Runs, and the Verifiability Discount in Crypto Protocols"
   authors: [Doohwi Cha, Hanhee Kim, Hyeonjun Yeo, Minsuk Sung, Minjae Lee, Seunghan Son, Donghwa Seo, Juyeong Lee]
-  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer proceedings, to appear"
   year: 2026
   status: presented
 
 - id: basis-only-funding
   title: "Basis-Only Funding Is Not Dividend Fair: Settlement Design in Crypto Equity Perpetuals"
   authors: [Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, Minsuk Sung, Minjae Lee]
-  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer proceedings, to appear"
   year: 2026
   status: presented
 
 - id: cross-venue-agreement
   title: "When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles"
   authors: [Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee, Minjae Lee, Minsuk Sung]
-  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer Lecture Notes in Operations Research"
+  venue: "MARBLE 2026 · 7th International Conference on Mathematical Research for Blockchain Economy, Limassol, Cyprus · Springer proceedings, to appear"
   year: 2026
   status: presented
 
