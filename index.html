@@ -18,6 +18,7 @@ use_math: false
         <p class="academic-profile__name" lang="ko">{{ profile.name_ko }}</p>
         <p class="academic-profile__position">{% include localized.html en=profile.position ko=profile.position_ko %}</p>
         <p><a href="{{ profile.lab_url }}">{{ profile.lab }}</a><br>{% include localized.html en=profile.institution ko=profile.institution_ko %}</p>
+        {% if profile.lab2 %}<p class="academic-profile__affiliation"><a href="{{ profile.lab2_url }}">{{ profile.lab2 }}</a><br>{% include localized.html en=profile.lab2_role ko=profile.lab2_role_ko %}</p>{% endif %}
         <p class="academic-profile__location">{% include localized.html en=profile.location ko=profile.location_ko %}</p>
         <a class="academic-button" href="{{ '/cv/' | relative_url }}">{% include localized.html en="View CV" ko="CV 보기" %} <span aria-hidden="true">↗</span></a>
       </div>
