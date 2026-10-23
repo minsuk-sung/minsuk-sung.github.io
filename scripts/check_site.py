@@ -121,6 +121,13 @@ def validate(site):
     if home and 'class="academic-news"' not in home.html:
         errors.append("Home page is missing the news section")
 
+    cv = pages.get("/cv/")
+    for pdf in ["/assets/cv/minsuk-sung-cv.pdf", "/assets/cv/minsuk-sung-cv-ko.pdf"]:
+        if not (site / pdf.lstrip("/")).is_file():
+            errors.append(f"Missing CV PDF: {pdf}")
+        if cv and pdf not in cv.links:
+            errors.append(f"CV page does not link {pdf}")
+
     for route in RETIRED:
         if route_file(site, route).is_file() or (site / route.lstrip("/")).is_file():
             errors.append(f"Retired or private route is published: {route}")
