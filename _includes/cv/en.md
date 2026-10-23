@@ -69,12 +69,12 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 
 ## Awards
 
-- Feb. 2021 — Oral disease medical imaging AI competition (Samsung Medical Center, Ajou University Hospital, NIA): **3rd place** · [article](https://www.dailydental.co.kr/mobile/article.html?no=114298)
-- Dec. 2020 — 4th Big Data Festival (Mirae Asset Daewoo): **Excellence Award** · [article](https://www.mk.co.kr/news/stock/view/2020/12/1259993/)
+- Feb. 2021 — Oral disease medical imaging AI competition (Samsung Medical Center, Ajou University Hospital, NIA): **3rd place**, team Aㅏ해보세요 · [article](https://www.dailydental.co.kr/mobile/article.html?no=114298)
+- Dec. 2020 — 4th Big Data Festival (Mirae Asset Daewoo): **Excellence Award**, team 상타나HOXY · [article](https://www.mk.co.kr/news/stock/view/2020/12/1259993/)
 - June 2020 — Biological optical data AI competition (DACON): **7th of 696**
 - Apr. 2020 — Public data temperature estimation AI competition (DACON): **2nd of 1,081**
-- Nov. 2019 — 3rd Big Data Festival (Mirae Asset Daewoo): **Gold Award** · [article](https://www.sedaily.com/NewsVIew/1VQZ29IB2W)
-- Nov. 2019 — 7th Big Contest (Ministry of Science and ICT, NIA): **Top Excellence Award**
+- Nov. 2019 — 3rd Big Data Festival (Mirae Asset Daewoo): **Gold Award**, team 이등 · [article](https://www.sedaily.com/NewsVIew/1VQZ29IB2W)
+- Nov. 2019 — 7th Big Contest (Ministry of Science and ICT, NIA): **Top Excellence Award**, team 메로나
 - Sept. 2019 — Space weather disaster prediction AI competition (National Radio Research Agency): **7th in the finals**
 - Mar. 2019 — Seoul Hardware Hackathon (Seoul Business Agency): **3rd place**
 
