@@ -21,10 +21,12 @@ Human & AI Visual Perception · Explainable AI · Vision-Language Models · AI i
 
 ## Work experience
 
-- **Eugene Investment & Securities** — Intern, CM Team, Bond Solutions Office, Fixed Income Division — May 2026–Present  
-  LLM-based collection and analysis of large, diverse domestic and overseas bond-market data; generating pre-market commentary on Korea Treasury Bonds, building supply–demand analysis dashboards, and developing AI-driven trading strategies.
-- **Mirae Asset Daewoo** — Intern — Jan.–Feb. 2021  
-  Financial app reputation analysis and comparative NLP research.
+- **Eugene Investment & Securities** — CM Team, Fixed Income Division — Dec. 2026–Present<br>
+  I focus on bond brokerage and also trade bonds. I monitor the Korean Treasury yield curve, bond futures, and trading flows by investor type.
+- **Eugene Investment & Securities** — CM Team Intern, Bond Solutions Office — May–Nov. 2026<br>
+  Built a bond flow dashboard and a chatbot for market data queries. Automated daily market briefings with LangGraph and developed AI trading strategies.
+- **Mirae Asset Daewoo** — Big Data Team Intern — Jan.–Feb. 2021<br>
+  Used NLP to compare user feedback on the firm’s financial apps with reviews of competing apps.
 
 ## Publications
 
